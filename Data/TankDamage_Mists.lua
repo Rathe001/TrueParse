@@ -31,10 +31,10 @@ local _, TP = ...
 TP.TANK_DAMAGE_ANCHOR_UNIT = "mean-multiple"
 
 TP.TANK_DAMAGE_ANCHORS = {
-	default = { 0.84, 1.16, 1.58 }, -- DERIVED: median of the 5 crawled specs
-	[66] = { 0.73, 1.08, 1.53 }, -- Prot Paladin (n=71)
-	[73] = { 0.78, 1.09, 1.53 }, -- Prot Warrior (n=66)
-	[104] = { 0.91, 1.16, 1.69 }, -- Guardian Druid (n=70)
-	[250] = { 0.84, 1.16, 1.58 }, -- Blood DK (n=95)
-	[268] = { 1.04, 1.38, 1.63 }, -- Brewmaster (n=56)
+	default = { 0.85, 1.15, 1.57 }, -- DERIVED: median of the 5 crawled specs
+	[66] = { 0.73, 1.04, 1.45 }, -- Prot Paladin (n=72)
+	[73] = { 0.82, 1.13, 1.58 }, -- Prot Warrior (n=66)
+	[104] = { 0.97, 1.26, 1.7 }, -- Guardian Druid (n=67)
+	[250] = { 0.85, 1.15, 1.57 }, -- Blood DK (n=99)
+	[268] = { 0.99, 1.3, 1.55 }, -- Brewmaster (n=53)
 }
