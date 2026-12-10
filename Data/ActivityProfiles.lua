@@ -5,17 +5,18 @@
 -- as bad play - this carries each boss's own expected activity so the
 -- anchor can shift to match what the fight actually allows.
 -- factor = this encounter's median / the median across all encounters.
--- Generated 2026-10-03 - The Venomous Abyss. Reference median: 99.2%.
+-- Generated 2026-12-04 - The Venomous Abyss. Reference median: 98.9%.
 local _, TP = ...
 
 TP.ActivityProfiles = TP.ActivityProfiles or {}
-TP.ActivityProfiles.reference = 99.2
-TP.ActivityProfiles["Entombed Sentinels"] = { n = 384, p50 = 98.5, factor = 0.993 }
-TP.ActivityProfiles["Nek'zali the Soulcoiler"] = { n = 408, p50 = 99.4, factor = 1.002 }
-TP.ActivityProfiles["Nymrissa Wavecaller"] = { n = 409, p50 = 99.4, factor = 1.002 }
-TP.ActivityProfiles["Sszorak"] = { n = 439, p50 = 99.4, factor = 1.002 }
-TP.ActivityProfiles["The Coiled Altar"] = { n = 367, p50 = 99.3, factor = 1.001 }
-TP.ActivityProfiles["The Lost Explorers"] = { n = 407, p50 = 99.1, factor = 0.999 }
-TP.ActivityProfiles["The Twin Fangs"] = { n = 403, p50 = 99.3, factor = 1.001 }
-TP.ActivityProfiles["Ula'tek"] = { n = 409, p50 = 93.4, factor = 0.942 }
-TP.ActivityProfiles["Vashnik the Malignant"] = { n = 408, p50 = 99.3, factor = 1.001 }
+TP.ActivityProfiles.reference = 98.9
+TP.ActivityProfiles["Entombed Sentinels"] = { n = 378, p50 = 96, factor = 0.971 }
+TP.ActivityProfiles["Kith'ix"] = { n = 411, p50 = 98.8, factor = 0.999 }
+TP.ActivityProfiles["Nek'zali the Soulcoiler"] = { n = 393, p50 = 99.2, factor = 1.003 }
+TP.ActivityProfiles["Nymrissa Wavecaller"] = { n = 394, p50 = 99.1, factor = 1.002 }
+TP.ActivityProfiles["Sszorak"] = { n = 339, p50 = 99.3, factor = 1.004 }
+TP.ActivityProfiles["The Coiled Altar"] = { n = 384, p50 = 98.8, factor = 0.999 }
+TP.ActivityProfiles["The Lost Explorers"] = { n = 357, p50 = 99, factor = 1.001 }
+TP.ActivityProfiles["The Twin Fangs"] = { n = 371, p50 = 99.2, factor = 1.003 }
+TP.ActivityProfiles["Ula'tek"] = { n = 368, p50 = 91.4, factor = 0.924 }
+TP.ActivityProfiles["Vashnik the Malignant"] = { n = 370, p50 = 99.2, factor = 1.003 }

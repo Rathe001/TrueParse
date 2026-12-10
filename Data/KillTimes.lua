@@ -13,27 +13,30 @@ local function put(name, bracket, killTime)
 	E[name][bracket].killTime = killTime
 end
 
-put("Entombed Sentinels", "3", { n = 1000, curve = { { 99, 174.7 }, { 95, 183.7 }, { 90, 189.6 }, { 75, 197.4 }, { 50, 204.2 }, { 25, 208.9 }, { 10, 211.3 } }, avgSize = 23.4, healers = { avg = 3.4, mode = 4, modePct = 38 } })
-put("Entombed Sentinels", "4", { n = 1000, curve = { { 99, 219.6 }, { 95, 228.4 }, { 90, 235.9 }, { 75, 247.3 }, { 50, 265.3 }, { 25, 271.8 }, { 10, 275 } }, avgSize = 21.7, healers = { avg = 3.4, mode = 4, modePct = 40 } })
-put("Nek'zali the Soulcoiler", "3", { n = 1000, curve = { { 99, 143.1 }, { 95, 156.8 }, { 90, 163 }, { 75, 173.2 }, { 50, 183.5 }, { 25, 190.2 }, { 10, 192.9 } }, avgSize = 21.8, healers = { avg = 3.3, mode = 3, modePct = 33 } })
-put("Nek'zali the Soulcoiler", "4", { n = 1000, curve = { { 99, 191.9 }, { 95, 206.9 }, { 90, 211.4 }, { 75, 217.8 }, { 50, 225.6 }, { 25, 232.4 }, { 10, 236.5 } }, avgSize = 24.3, healers = { avg = 3.8, mode = 4, modePct = 45 } })
-put("Nymrissa Wavecaller", "3", { n = 1000, curve = { { 99, 128.6 }, { 95, 140.3 }, { 90, 147.1 }, { 75, 159.6 }, { 50, 173 }, { 25, 182 }, { 10, 186.2 } }, avgSize = 22.7, healers = { avg = 3.6, mode = 4, modePct = 33 } })
-put("Nymrissa Wavecaller", "4", { n = 1000, curve = { { 99, 179.8 }, { 95, 194.4 }, { 90, 200.5 }, { 75, 211.5 }, { 50, 221.8 }, { 25, 232.5 }, { 10, 236.7 } }, avgSize = 23, healers = { avg = 3.8, mode = 4, modePct = 43 } })
-put("Sszorak", "3", { n = 1000, curve = { { 99, 171.4 }, { 95, 190.7 }, { 90, 197.9 }, { 75, 206.4 }, { 50, 216.1 }, { 25, 222.4 }, { 10, 225.7 } }, avgSize = 20.8, healers = { avg = 3, mode = 2, modePct = 31 } })
-put("Sszorak", "4", { n = 1000, curve = { { 99, 220.5 }, { 95, 236.9 }, { 90, 245.7 }, { 75, 253.5 }, { 50, 259.6 }, { 25, 264.1 }, { 10, 266.1 } }, avgSize = 21.5, healers = { avg = 3.5, mode = 4, modePct = 42 } })
-put("The Coiled Altar", "3", { n = 1000, curve = { { 99, 174.7 }, { 95, 193.2 }, { 90, 199.3 }, { 75, 209.7 }, { 50, 219.1 }, { 25, 225.4 }, { 10, 228.9 } }, avgSize = 22, healers = { avg = 3.5, mode = 4, modePct = 40 } })
-put("The Coiled Altar", "4", { n = 1000, curve = { { 99, 277.5 }, { 95, 295.5 }, { 90, 302.5 }, { 75, 314.4 }, { 50, 325.9 }, { 25, 334.5 }, { 10, 338.8 } }, avgSize = 24.2, healers = { avg = 4.1, mode = 4, modePct = 52 } })
-put("The Lost Explorers", "3", { n = 1000, curve = { { 99, 125.8 }, { 95, 133.5 }, { 90, 136.9 }, { 75, 142.5 }, { 50, 148.7 }, { 25, 153.2 }, { 10, 155.8 } }, avgSize = 23.8, healers = { avg = 3.6, mode = 4, modePct = 40 } })
-put("The Lost Explorers", "4", { n = 1000, curve = { { 99, 161.7 }, { 95, 182 }, { 90, 190.6 }, { 75, 202 }, { 50, 211.1 }, { 25, 218.9 }, { 10, 222.2 } }, avgSize = 24.2, healers = { avg = 3.9, mode = 4, modePct = 41 } })
-put("The Twin Fangs", "3", { n = 1000, curve = { { 99, 209.5 }, { 95, 224 }, { 90, 232.3 }, { 75, 244 }, { 50, 254.6 }, { 25, 261.2 }, { 10, 264.9 } }, avgSize = 23.4, healers = { avg = 3.5, mode = 4, modePct = 36 } })
-put("The Twin Fangs", "4", { n = 1000, curve = { { 99, 276.7 }, { 95, 298.7 }, { 90, 307.9 }, { 75, 329.2 }, { 50, 344 }, { 25, 352.3 }, { 10, 355.7 } }, avgSize = 23.6, healers = { avg = 3.9, mode = 4, modePct = 45 } })
-put("Ula'tek", "3", { n = 1000, curve = { { 99, 145.4 }, { 95, 147.5 }, { 90, 149 }, { 75, 151.3 }, { 50, 154.2 }, { 25, 156.4 }, { 10, 254.2 } }, avgSize = 24.5, healers = { avg = 3.9, mode = 4, modePct = 43 } })
-put("Ula'tek", "4", { n = 1000, curve = { { 99, 433.7 }, { 95, 441 }, { 90, 444.7 }, { 75, 452.7 }, { 50, 466.6 }, { 25, 479.4 }, { 10, 494.1 } }, avgSize = 24.9, healers = { avg = 4.5, mode = 4, modePct = 52 } })
-put("Vashnik the Malignant", "3", { n = 1000, curve = { { 99, 135.6 }, { 95, 142.8 }, { 90, 146 }, { 75, 152.3 }, { 50, 158.6 }, { 25, 163 }, { 10, 165.5 } }, avgSize = 24, healers = { avg = 3.6, mode = 4, modePct = 38 } })
-put("Vashnik the Malignant", "4", { n = 1000, curve = { { 99, 204.4 }, { 95, 219.4 }, { 90, 225.5 }, { 75, 234.5 }, { 50, 243 }, { 25, 248.7 }, { 10, 251.2 } }, avgSize = 23.9, healers = { avg = 3.7, mode = 4, modePct = 45 } })
+put("Entombed Sentinels", "3", { n = 1000, curve = { { 99, 161.4 }, { 95, 214.6 }, { 90, 237.2 }, { 75, 280.7 }, { 50, 315.2 }, { 25, 333.1 }, { 10, 342.2 } }, avgSize = 14, healers = { avg = 2.4, mode = 2, modePct = 62 } })
+put("Entombed Sentinels", "4", { n = 1000, curve = { { 99, 171.5 }, { 95, 185.3 }, { 90, 191.3 }, { 75, 198.4 }, { 50, 206.1 }, { 25, 212.3 }, { 10, 215.8 } }, avgSize = 18.8, healers = { avg = 2.7, mode = 2, modePct = 47 } })
+put("Kith'ix", "3", { n = 1000, curve = { { 99, 113.6 }, { 95, 129.9 }, { 90, 137.4 }, { 75, 147.7 }, { 50, 163.7 }, { 25, 187.7 }, { 10, 196.7 } }, avgSize = 17.5, healers = { avg = 3.2, mode = 3, modePct = 34 } })
+put("Kith'ix", "4", { n = 1000, curve = { { 99, 140.7 }, { 95, 152.8 }, { 90, 158.4 }, { 75, 168.3 }, { 50, 186.2 }, { 25, 196.6 }, { 10, 199.9 } }, avgSize = 22.1, healers = { avg = 3.8, mode = 4, modePct = 50 } })
+put("Nek'zali the Soulcoiler", "3", { n = 1000, curve = { { 99, 130.5 }, { 95, 142.1 }, { 90, 151.6 }, { 75, 166.8 }, { 50, 181.5 }, { 25, 193.9 }, { 10, 201.3 } }, avgSize = 15.1, healers = { avg = 2.5, mode = 2, modePct = 47 } })
+put("Nek'zali the Soulcoiler", "4", { n = 1000, curve = { { 99, 169.4 }, { 95, 181.8 }, { 90, 186.7 }, { 75, 196.1 }, { 50, 204.2 }, { 25, 209 }, { 10, 211.5 } }, avgSize = 21.3, healers = { avg = 3.1, mode = 3, modePct = 37 } })
+put("Nymrissa Wavecaller", "3", { n = 121, curve = { { 99, 114.9 }, { 95, 160.2 }, { 90, 183.1 }, { 75, 220.8 }, { 50, 255.3 }, { 25, 300.8 }, { 10, 350.8 } }, avgSize = 12.9, healers = { avg = 2.5, mode = 2, modePct = 60 } })
+put("Nymrissa Wavecaller", "4", { n = 1000, curve = { { 99, 154.1 }, { 95, 160.7 }, { 90, 167 }, { 75, 180.3 }, { 50, 193 }, { 25, 203.8 }, { 10, 210.2 } }, avgSize = 19.2, healers = { avg = 2.9, mode = 2, modePct = 38 } })
+put("Sszorak", "3", { n = 1000, curve = { { 99, 135.4 }, { 95, 145.4 }, { 90, 153.2 }, { 75, 166.9 }, { 50, 181.8 }, { 25, 191.3 }, { 10, 197 } }, avgSize = 14.7, healers = { avg = 2.3, mode = 2, modePct = 55 } })
+put("Sszorak", "4", { n = 1000, curve = { { 99, 172.1 }, { 95, 184.4 }, { 90, 189.8 }, { 75, 197.6 }, { 50, 205.5 }, { 25, 211.5 }, { 10, 214.6 } }, avgSize = 19.1, healers = { avg = 2.8, mode = 2, modePct = 40 } })
+put("The Coiled Altar", "3", { n = 1000, curve = { { 99, 186.4 }, { 95, 215.6 }, { 90, 233.6 }, { 75, 264.3 }, { 50, 289.6 }, { 25, 307.5 }, { 10, 316.1 } }, avgSize = 14, healers = { avg = 2.5, mode = 2, modePct = 51 } })
+put("The Coiled Altar", "4", { n = 1000, curve = { { 99, 242.9 }, { 95, 255.4 }, { 90, 262.6 }, { 75, 277.2 }, { 50, 289.8 }, { 25, 298.6 }, { 10, 302.7 } }, avgSize = 20.4, healers = { avg = 3.1, mode = 3, modePct = 36 } })
+put("The Lost Explorers", "3", { n = 1000, curve = { { 99, 99.2 }, { 95, 113.1 }, { 90, 122.6 }, { 75, 135.4 }, { 50, 148.6 }, { 25, 160.2 }, { 10, 167.4 } }, avgSize = 15.4, healers = { avg = 2.5, mode = 2, modePct = 54 } })
+put("The Lost Explorers", "4", { n = 1000, curve = { { 99, 140.7 }, { 95, 146.9 }, { 90, 150.9 }, { 75, 159.1 }, { 50, 169.6 }, { 25, 178 }, { 10, 183.9 } }, avgSize = 20.9, healers = { avg = 3.1, mode = 3, modePct = 39 } })
+put("The Twin Fangs", "3", { n = 1000, curve = { { 99, 184 }, { 95, 201.2 }, { 90, 209.5 }, { 75, 227 }, { 50, 245.5 }, { 25, 265.4 }, { 10, 277.4 } }, avgSize = 14.8, healers = { avg = 2.4, mode = 2, modePct = 55 } })
+put("The Twin Fangs", "4", { n = 1000, curve = { { 99, 215.4 }, { 95, 231.1 }, { 90, 237.6 }, { 75, 249.2 }, { 50, 260.1 }, { 25, 270.7 }, { 10, 276.4 } }, avgSize = 20.5, healers = { avg = 3.1, mode = 3, modePct = 33 } })
+put("Ula'tek", "3", { n = 1000, curve = { { 99, 129.6 }, { 95, 314.7 }, { 90, 328.5 }, { 75, 346.2 }, { 50, 358.2 }, { 25, 367.6 }, { 10, 372.8 } }, avgSize = 15.2, healers = { avg = 3, mode = 3, modePct = 48 } })
+put("Ula'tek", "4", { n = 1000, curve = { { 99, 402.6 }, { 95, 416.8 }, { 90, 424.6 }, { 75, 431 }, { 50, 436.9 }, { 25, 441.2 }, { 10, 443.6 } }, avgSize = 20, healers = { avg = 3.5, mode = 4, modePct = 45 } })
+put("Vashnik the Malignant", "3", { n = 1000, curve = { { 99, 132.8 }, { 95, 166.8 }, { 90, 182 }, { 75, 200.1 }, { 50, 223.4 }, { 25, 237.4 }, { 10, 246.8 } }, avgSize = 14.8, healers = { avg = 2.5, mode = 2, modePct = 52 } })
+put("Vashnik the Malignant", "4", { n = 1000, curve = { { 99, 163 }, { 95, 171.4 }, { 90, 175.7 }, { 75, 184.6 }, { 50, 192.9 }, { 25, 199.7 }, { 10, 202.8 } }, avgSize = 21.2, healers = { avg = 3, mode = 2, modePct = 35 } })
 
 TP.Percentiles.ids = TP.Percentiles.ids or {}
 TP.Percentiles.ids[3445] = "Entombed Sentinels"
+TP.Percentiles.ids[3513] = "Kith'ix"
 TP.Percentiles.ids[3470] = "Nek'zali the Soulcoiler"
 TP.Percentiles.ids[3379] = "Nymrissa Wavecaller"
 TP.Percentiles.ids[3420] = "Sszorak"

@@ -10,10 +10,10 @@
 local _, TP = ...
 
 TP.TANK_ANCHORS = {
-	default = { 34.5, 46.7, 69.4 }, -- DERIVED: median of the 5 crawled specs
-	[66] = { 34.5, 46.7, 73.4 }, -- Prot Paladin (n=71)
-	[73] = { 16.3, 28.9, 36.9 }, -- Prot Warrior (n=64)
-	[104] = { 8.6, 16.6, 43.5 }, -- Guardian Druid (n=64)
-	[250] = { 47, 61.4, 69.4 }, -- Blood DK (n=94)
-	[268] = { 65.9, 88, 96.9 }, -- Brewmaster (n=56)
+	default = { 35.9, 52.4, 68.7 }, -- DERIVED: median of the 5 crawled specs
+	[66] = { 35.9, 52.4, 73.4 }, -- Prot Paladin (n=72)
+	[73] = { 17.2, 27.9, 33.9 }, -- Prot Warrior (n=64)
+	[104] = { 6.1, 16.6, 37.6 }, -- Guardian Druid (n=61)
+	[250] = { 45.7, 60.2, 68.7 }, -- Blood DK (n=98)
+	[268] = { 66.3, 80.4, 95.2 }, -- Brewmaster (n=53)
 }

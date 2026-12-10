@@ -6,186 +6,193 @@
 -- taker's typical damage from it (per-taker, not per-hit - the table
 -- has no hit counts). Feeds DeathCause (why a player died) and mechanic
 -- coaching (names + impact of the avoidable ability a player ate).
--- Generated 2026-10-03 - The Venomous Abyss.
+-- Generated 2026-12-04 - The Venomous Abyss.
 local _, TP = ...
 
 TP.DAMAGE_PROFILES = TP.DAMAGE_PROFILES or {}
 TP.DAMAGE_PROFILES.ids = TP.DAMAGE_PROFILES.ids or {}
 local E = TP.DAMAGE_PROFILES
 E["Entombed Sentinels"] = E["Entombed Sentinels"] or {}
-E["Entombed Sentinels"]["Blessing of Dawn"] = { hitRate = 0.013, tankOnly = false, share = 0.002, avgDmg = 2182966, guid = 210380, n = 397 }
-E["Entombed Sentinels"]["Blighted Blood"] = { hitRate = 0.063, tankOnly = false, share = 0.005, avgDmg = 1328277, guid = 1284471, n = 397 }
-E["Entombed Sentinels"]["Blood Venom"] = { hitRate = 0.154, tankOnly = false, share = 0.014, avgDmg = 1564322, guid = 1284210, n = 397 }
-E["Entombed Sentinels"]["Bloodvenom Injection"] = { hitRate = 0.086, tankOnly = true, share = 0.042, avgDmg = 8578443, guid = 1310126, n = 397 }
-E["Entombed Sentinels"]["Burning Rush"] = { hitRate = 0.015, tankOnly = false, share = 0.001, avgDmg = 1366643, guid = 111400, n = 397 }
-E["Entombed Sentinels"]["Clinging Murk"] = { hitRate = 0.023, tankOnly = false, share = 0.001, avgDmg = 686185, guid = 1303097, n = 397 }
-E["Entombed Sentinels"]["Contaminate"] = { hitRate = 0.907, tankOnly = false, share = 0.124, avgDmg = 2380241, guid = 1284258, n = 397 }
-E["Entombed Sentinels"]["Cultivated Burst"] = { hitRate = 0.055, tankOnly = false, share = 0.006, avgDmg = 1792045, guid = 1284948, n = 397 }
-E["Entombed Sentinels"]["Deadly Venom"] = { hitRate = 0.043, tankOnly = false, share = 0.006, avgDmg = 2312944, guid = 1297338, n = 397 }
-E["Entombed Sentinels"]["Empowering Slam"] = { hitRate = 0.053, tankOnly = true, share = 0.01, avgDmg = 3453121, guid = 1284458, n = 397 }
-E["Entombed Sentinels"]["Helical Toxins"] = { hitRate = 0.02, tankOnly = false, share = 0, avgDmg = 280960, guid = 1284813, n = 397 }
-E["Entombed Sentinels"]["Living Venom"] = { hitRate = 0.123, tankOnly = false, share = 0.009, avgDmg = 1250401, guid = 1284209, n = 397 }
-E["Entombed Sentinels"]["Mark of Acid"] = { hitRate = 0.965, tankOnly = false, share = 0.291, avgDmg = 5254453, guid = 1284500, n = 397 }
-E["Entombed Sentinels"]["Mark of Blood"] = { hitRate = 0.962, tankOnly = false, share = 0.287, avgDmg = 5187866, guid = 1284506, n = 397 }
-E["Entombed Sentinels"]["Melee"] = { hitRate = 0.086, tankOnly = true, share = 0.083, avgDmg = 16852635, guid = 1, n = 397 }
-E["Entombed Sentinels"]["Noxious Blast"] = { hitRate = 0.06, tankOnly = false, share = 0.002, avgDmg = 640785, guid = 1284452, n = 397 }
-E["Entombed Sentinels"]["Refraction"] = { hitRate = 0.078, tankOnly = false, share = 0.007, avgDmg = 1510303, guid = 1309786, n = 397 }
-E["Entombed Sentinels"]["Stagger"] = { hitRate = 0.013, tankOnly = true, share = 0.01, avgDmg = 13844191, guid = 124255, n = 397 }
-E["Entombed Sentinels"]["Toxic Droplets"] = { hitRate = 0.65, tankOnly = false, share = 0.065, avgDmg = 1737777, guid = 1284451, n = 397 }
-E["Entombed Sentinels"]["Unstable Miasma"] = { hitRate = 0.531, tankOnly = false, share = 0.034, avgDmg = 1105651, guid = 1288282, n = 397 }
+E["Entombed Sentinels"]["Blighted Blood"] = { hitRate = 0.09, tankOnly = false, share = 0.008, avgDmg = 1167805, guid = 1284471, n = 390 }
+E["Entombed Sentinels"]["Blood Venom"] = { hitRate = 0.249, tankOnly = false, share = 0.027, avgDmg = 1436712, guid = 1284210, n = 390 }
+E["Entombed Sentinels"]["Bloodvenom Injection"] = { hitRate = 0.077, tankOnly = true, share = 0.038, avgDmg = 6587264, guid = 1310126, n = 390 }
+E["Entombed Sentinels"]["Clinging Murk"] = { hitRate = 0.023, tankOnly = false, share = 0.001, avgDmg = 474886, guid = 1303097, n = 390 }
+E["Entombed Sentinels"]["Contaminate"] = { hitRate = 0.897, tankOnly = false, share = 0.104, avgDmg = 1530729, guid = 1284258, n = 390 }
+E["Entombed Sentinels"]["Cultivated Burst"] = { hitRate = 0.046, tankOnly = false, share = 0.006, avgDmg = 1723003, guid = 1284948, n = 390 }
+E["Entombed Sentinels"]["Empowering Slam"] = { hitRate = 0.046, tankOnly = true, share = 0.01, avgDmg = 2894562, guid = 1284458, n = 390 }
+E["Entombed Sentinels"]["Helical Toxins"] = { hitRate = 0.051, tankOnly = false, share = 0.003, avgDmg = 853432, guid = 1284813, n = 390 }
+E["Entombed Sentinels"]["Living Venom"] = { hitRate = 0.169, tankOnly = false, share = 0.014, avgDmg = 1063730, guid = 1284209, n = 390 }
+E["Entombed Sentinels"]["Mark of Acid"] = { hitRate = 0.972, tankOnly = false, share = 0.307, avgDmg = 4165585, guid = 1284500, n = 390 }
+E["Entombed Sentinels"]["Mark of Blood"] = { hitRate = 0.964, tankOnly = false, share = 0.292, avgDmg = 3999084, guid = 1284506, n = 390 }
+E["Entombed Sentinels"]["Melee"] = { hitRate = 0.079, tankOnly = false, share = 0.075, avgDmg = 12481929, guid = 1, n = 390 }
+E["Entombed Sentinels"]["Noxious Blast"] = { hitRate = 0.131, tankOnly = false, share = 0.007, avgDmg = 684673, guid = 1284452, n = 390 }
+E["Entombed Sentinels"]["Refraction"] = { hitRate = 0.064, tankOnly = false, share = 0.006, avgDmg = 1266141, guid = 1309786, n = 390 }
+E["Entombed Sentinels"]["Stretch Time"] = { hitRate = 0.013, tankOnly = false, share = 0.001, avgDmg = 825199, guid = 413924, n = 390 }
+E["Entombed Sentinels"]["Toxic Droplets"] = { hitRate = 0.631, tankOnly = false, share = 0.06, avgDmg = 1258374, guid = 1284451, n = 390 }
+E["Entombed Sentinels"]["Unstable Miasma"] = { hitRate = 0.418, tankOnly = false, share = 0.03, avgDmg = 942309, guid = 1288282, n = 390 }
 E.ids[3445] = "Entombed Sentinels"
+E["Kith'ix"] = E["Kith'ix"] or {}
+E["Kith'ix"]["Blood of the Old Ones"] = { hitRate = 0.014, tankOnly = false, share = 0.002, avgDmg = 1158688, guid = 1308670, n = 423 }
+E["Kith'ix"]["Dark Devastation"] = { hitRate = 0.033, tankOnly = false, share = 0.007, avgDmg = 2127384, guid = 1304946, n = 423 }
+E["Kith'ix"]["Digestive Juices"] = { hitRate = 0.974, tankOnly = false, share = 0.208, avgDmg = 2254398, guid = 1302319, n = 423 }
+E["Kith'ix"]["Eclipse Fragment"] = { hitRate = 0.121, tankOnly = false, share = 0.042, avgDmg = 3695492, guid = 1308674, n = 423 }
+E["Kith'ix"]["Eightfold Eclipse"] = { hitRate = 0.544, tankOnly = false, share = 0.088, avgDmg = 1695684, guid = 1305876, n = 423 }
+E["Kith'ix"]["Extinguish"] = { hitRate = 0.189, tankOnly = false, share = 0.027, avgDmg = 1520580, guid = 1304424, n = 423 }
+E["Kith'ix"]["Melee"] = { hitRate = 0.076, tankOnly = false, share = 0.037, avgDmg = 5153366, guid = 1, n = 423 }
+E["Kith'ix"]["Nullify"] = { hitRate = 0.258, tankOnly = false, share = 0.092, avgDmg = 3759753, guid = 1308876, n = 423 }
+E["Kith'ix"]["Overwhelming Fear"] = { hitRate = 0.652, tankOnly = false, share = 0.099, avgDmg = 1597147, guid = 1304047, n = 423 }
+E["Kith'ix"]["Refraction"] = { hitRate = 0.047, tankOnly = false, share = 0.006, avgDmg = 1267825, guid = 1309786, n = 423 }
+E["Kith'ix"]["Suffocating Darkness"] = { hitRate = 0.946, tankOnly = false, share = 0.239, avgDmg = 2664622, guid = 1303165, n = 423 }
+E["Kith'ix"]["Suffocation"] = { hitRate = 0.028, tankOnly = false, share = 0.003, avgDmg = 1165046, guid = 1303257, n = 423 }
+E["Kith'ix"]["Twisted Appendage"] = { hitRate = 0.059, tankOnly = false, share = 0.007, avgDmg = 1297839, guid = 1303685, n = 423 }
+E["Kith'ix"]["Voidswarm"] = { hitRate = 0.236, tankOnly = false, share = 0.022, avgDmg = 990840, guid = 1301668, n = 423 }
+E["Kith'ix"]["Voidweave"] = { hitRate = 0.664, tankOnly = false, share = 0.108, avgDmg = 1720549, guid = 1302336, n = 423 }
+E.ids[3513] = "Kith'ix"
 E["Nek'zali the Soulcoiler"] = E["Nek'zali the Soulcoiler"] or {}
-E["Nek'zali the Soulcoiler"]["Anguished Echoes"] = { hitRate = 0.049, tankOnly = false, share = 0.003, avgDmg = 636051, guid = 1294846, n = 425 }
-E["Nek'zali the Soulcoiler"]["Corpse Blight"] = { hitRate = 0.969, tankOnly = false, share = 0.199, avgDmg = 2519940, guid = 1307939, n = 425 }
-E["Nek'zali the Soulcoiler"]["Cremation"] = { hitRate = 0.421, tankOnly = false, share = 0.036, avgDmg = 1057763, guid = 1289875, n = 425 }
-E["Nek'zali the Soulcoiler"]["Essence Rend"] = { hitRate = 0.054, tankOnly = false, share = 0.003, avgDmg = 780133, guid = 1287434, n = 425 }
-E["Nek'zali the Soulcoiler"]["Hollowing Strikes"] = { hitRate = 0.08, tankOnly = true, share = 0.033, avgDmg = 5102126, guid = 1284109, n = 425 }
-E["Nek'zali the Soulcoiler"]["Hungering Pyre"] = { hitRate = 0.035, tankOnly = false, share = 0.003, avgDmg = 901286, guid = 1289855, n = 425 }
-E["Nek'zali the Soulcoiler"]["Latent Cultist"] = { hitRate = 0.332, tankOnly = false, share = 0.049, avgDmg = 1809244, guid = 1288554, n = 425 }
-E["Nek'zali the Soulcoiler"]["Melee"] = { hitRate = 0.094, tankOnly = false, share = 0.038, avgDmg = 4921605, guid = 1, n = 425 }
-E["Nek'zali the Soulcoiler"]["Possession Barrage"] = { hitRate = 0.951, tankOnly = false, share = 0.111, avgDmg = 1426534, guid = 1292034, n = 425 }
-E["Nek'zali the Soulcoiler"]["Refraction"] = { hitRate = 0.087, tankOnly = false, share = 0.009, avgDmg = 1260225, guid = 1309786, n = 425 }
-E["Nek'zali the Soulcoiler"]["Slithering Flame"] = { hitRate = 0.148, tankOnly = false, share = 0.012, avgDmg = 962679, guid = 1294933, n = 425 }
-E["Nek'zali the Soulcoiler"]["Soul Transfer"] = { hitRate = 0.092, tankOnly = false, share = 0.009, avgDmg = 1200631, guid = 1295085, n = 425 }
-E["Nek'zali the Soulcoiler"]["Soulcoil Rite"] = { hitRate = 1, tankOnly = false, share = 0.436, avgDmg = 5341771, guid = 1288772, n = 425 }
-E["Nek'zali the Soulcoiler"]["Soulcoil Well"] = { hitRate = 0.012, tankOnly = false, share = 0.002, avgDmg = 1639824, guid = 1290390, n = 425 }
-E["Nek'zali the Soulcoiler"]["Uncoiling"] = { hitRate = 0.435, tankOnly = false, share = 0.034, avgDmg = 954774, guid = 1292315, n = 425 }
-E["Nek'zali the Soulcoiler"]["Vessel of Awakening"] = { hitRate = 0.181, tankOnly = false, share = 0.018, avgDmg = 1235580, guid = 1297630, n = 425 }
+E["Nek'zali the Soulcoiler"]["Anguished Echoes"] = { hitRate = 0.06, tankOnly = false, share = 0.004, avgDmg = 698266, guid = 1294846, n = 414 }
+E["Nek'zali the Soulcoiler"]["Corpse Blight"] = { hitRate = 0.906, tankOnly = false, share = 0.165, avgDmg = 2026125, guid = 1307939, n = 414 }
+E["Nek'zali the Soulcoiler"]["Cremation"] = { hitRate = 0.343, tankOnly = false, share = 0.033, avgDmg = 1074820, guid = 1289875, n = 414 }
+E["Nek'zali the Soulcoiler"]["Essence Rend"] = { hitRate = 0.048, tankOnly = false, share = 0.003, avgDmg = 707817, guid = 1287434, n = 414 }
+E["Nek'zali the Soulcoiler"]["Hollowing Strikes"] = { hitRate = 0.072, tankOnly = true, share = 0.03, avgDmg = 4540230, guid = 1284109, n = 414 }
+E["Nek'zali the Soulcoiler"]["Hungering Pyre"] = { hitRate = 0.048, tankOnly = false, share = 0.005, avgDmg = 1046042, guid = 1289855, n = 414 }
+E["Nek'zali the Soulcoiler"]["Latent Cultist"] = { hitRate = 0.461, tankOnly = false, share = 0.081, avgDmg = 1965229, guid = 1288554, n = 414 }
+E["Nek'zali the Soulcoiler"]["Melee"] = { hitRate = 0.075, tankOnly = false, share = 0.032, avgDmg = 4800521, guid = 1, n = 414 }
+E["Nek'zali the Soulcoiler"]["Omnium Folio"] = { hitRate = 0.012, tankOnly = false, share = 0, avgDmg = 4066, guid = 1302265, n = 414 }
+E["Nek'zali the Soulcoiler"]["Possession Barrage"] = { hitRate = 0.915, tankOnly = false, share = 0.11, avgDmg = 1337114, guid = 1292034, n = 414 }
+E["Nek'zali the Soulcoiler"]["Refraction"] = { hitRate = 0.065, tankOnly = false, share = 0.007, avgDmg = 1165079, guid = 1309786, n = 414 }
+E["Nek'zali the Soulcoiler"]["Slithering Flame"] = { hitRate = 0.239, tankOnly = false, share = 0.019, avgDmg = 905627, guid = 1294933, n = 414 }
+E["Nek'zali the Soulcoiler"]["Soul Transfer"] = { hitRate = 0.121, tankOnly = false, share = 0.013, avgDmg = 1155438, guid = 1295085, n = 414 }
+E["Nek'zali the Soulcoiler"]["Soulcoil Rite"] = { hitRate = 1, tankOnly = false, share = 0.434, avgDmg = 4839403, guid = 1288772, n = 414 }
+E["Nek'zali the Soulcoiler"]["Soulcoil Well"] = { hitRate = 0.053, tankOnly = false, share = 0.025, avgDmg = 5257181, guid = 1290390, n = 414 }
+E["Nek'zali the Soulcoiler"]["Uncoiling"] = { hitRate = 0.312, tankOnly = false, share = 0.023, avgDmg = 830008, guid = 1292315, n = 414 }
+E["Nek'zali the Soulcoiler"]["Vessel of Awakening"] = { hitRate = 0.087, tankOnly = false, share = 0.011, avgDmg = 1376702, guid = 1297630, n = 414 }
 E.ids[3470] = "Nek'zali the Soulcoiler"
 E["Nymrissa Wavecaller"] = E["Nymrissa Wavecaller"] or {}
-E["Nymrissa Wavecaller"]["Abyssal Rain"] = { hitRate = 1, tankOnly = false, share = 0.628, avgDmg = 7282859, guid = 1260843, n = 421 }
-E["Nymrissa Wavecaller"]["Blessing of Dawn"] = { hitRate = 0.012, tankOnly = false, share = 0.002, avgDmg = 1612071, guid = 210380, n = 421 }
-E["Nymrissa Wavecaller"]["Blessing of Sacrifice"] = { hitRate = 0.012, tankOnly = false, share = 0, avgDmg = 449232, guid = 6940, n = 421 }
-E["Nymrissa Wavecaller"]["Burning Rush"] = { hitRate = 0.055, tankOnly = false, share = 0.005, avgDmg = 1034209, guid = 111400, n = 421 }
-E["Nymrissa Wavecaller"]["Chilling Frost"] = { hitRate = 0.42, tankOnly = false, share = 0.017, avgDmg = 461667, guid = 1313393, n = 421 }
-E["Nymrissa Wavecaller"]["Fel Armor"] = { hitRate = 0.071, tankOnly = false, share = 0.002, avgDmg = 250951, guid = 387846, n = 421 }
-E["Nymrissa Wavecaller"]["Frost Orb"] = { hitRate = 0.449, tankOnly = false, share = 0.063, avgDmg = 1633109, guid = 1313448, n = 421 }
-E["Nymrissa Wavecaller"]["Iceblade Flurry"] = { hitRate = 0.076, tankOnly = false, share = 0.063, avgDmg = 9654540, guid = 1282945, n = 421 }
-E["Nymrissa Wavecaller"]["Lingering Frost"] = { hitRate = 0.361, tankOnly = false, share = 0.003, avgDmg = 107556, guid = 1257654, n = 421 }
-E["Nymrissa Wavecaller"]["Melee"] = { hitRate = 0.078, tankOnly = false, share = 0.024, avgDmg = 3612104, guid = 1, n = 421 }
-E["Nymrissa Wavecaller"]["Omnium Folio"] = { hitRate = 0.052, tankOnly = false, share = 0, avgDmg = 14051, guid = 1302265, n = 421 }
-E["Nymrissa Wavecaller"]["Pop!"] = { hitRate = 0.936, tankOnly = false, share = 0.054, avgDmg = 666247, guid = 1266340, n = 421 }
-E["Nymrissa Wavecaller"]["Pulsing Tides"] = { hitRate = 0.216, tankOnly = false, share = 0.034, avgDmg = 1817607, guid = 1271380, n = 421 }
-E["Nymrissa Wavecaller"]["Refraction"] = { hitRate = 0.124, tankOnly = false, share = 0.01, avgDmg = 956762, guid = 1309786, n = 421 }
-E["Nymrissa Wavecaller"]["Seriously Sharp Seashell"] = { hitRate = 0.112, tankOnly = false, share = 0, avgDmg = 47942, guid = 1292299, n = 421 }
-E["Nymrissa Wavecaller"]["Set Fire to the Pain"] = { hitRate = 0.019, tankOnly = false, share = 0, avgDmg = 244189, guid = 453286, n = 421 }
-E["Nymrissa Wavecaller"]["Shadow Word: Death"] = { hitRate = 0.017, tankOnly = false, share = 0, avgDmg = 116279, guid = 32409, n = 421 }
-E["Nymrissa Wavecaller"]["Shatter"] = { hitRate = 0.067, tankOnly = false, share = 0.016, avgDmg = 2788051, guid = 1313456, n = 421 }
-E["Nymrissa Wavecaller"]["Stretch Time"] = { hitRate = 0.021, tankOnly = false, share = 0.001, avgDmg = 610380, guid = 413924, n = 421 }
-E["Nymrissa Wavecaller"]["Swirling Whirlpools"] = { hitRate = 0.145, tankOnly = false, share = 0.008, avgDmg = 604327, guid = 1258677, n = 421 }
-E["Nymrissa Wavecaller"]["Wild Bite"] = { hitRate = 0.204, tankOnly = false, share = 0.065, avgDmg = 3708051, guid = 1265425, n = 421 }
+E["Nymrissa Wavecaller"]["Abyssal Rain"] = { hitRate = 1, tankOnly = false, share = 0.633, avgDmg = 6102060, guid = 1260843, n = 409 }
+E["Nymrissa Wavecaller"]["Burning Rush"] = { hitRate = 0.046, tankOnly = false, share = 0.004, avgDmg = 908867, guid = 111400, n = 409 }
+E["Nymrissa Wavecaller"]["Chilling Frost"] = { hitRate = 0.347, tankOnly = false, share = 0.016, avgDmg = 443813, guid = 1313393, n = 409 }
+E["Nymrissa Wavecaller"]["Fel Armor"] = { hitRate = 0.059, tankOnly = false, share = 0.001, avgDmg = 213382, guid = 387846, n = 409 }
+E["Nymrissa Wavecaller"]["Frost Orb"] = { hitRate = 0.418, tankOnly = false, share = 0.07, avgDmg = 1604653, guid = 1313448, n = 409 }
+E["Nymrissa Wavecaller"]["Iceblade Flurry"] = { hitRate = 0.073, tankOnly = false, share = 0.057, avgDmg = 7494366, guid = 1282945, n = 409 }
+E["Nymrissa Wavecaller"]["Lingering Frost"] = { hitRate = 0.357, tankOnly = false, share = 0.005, avgDmg = 125761, guid = 1257654, n = 409 }
+E["Nymrissa Wavecaller"]["Melee"] = { hitRate = 0.078, tankOnly = false, share = 0.026, avgDmg = 3226152, guid = 1, n = 409 }
+E["Nymrissa Wavecaller"]["Omnium Folio"] = { hitRate = 0.078, tankOnly = false, share = 0, avgDmg = 9010, guid = 1302265, n = 409 }
+E["Nymrissa Wavecaller"]["Pop!"] = { hitRate = 0.907, tankOnly = false, share = 0.046, avgDmg = 486271, guid = 1266340, n = 409 }
+E["Nymrissa Wavecaller"]["Pulsing Tides"] = { hitRate = 0.227, tankOnly = false, share = 0.035, avgDmg = 1467986, guid = 1271380, n = 409 }
+E["Nymrissa Wavecaller"]["Refraction"] = { hitRate = 0.122, tankOnly = false, share = 0.011, avgDmg = 862919, guid = 1309786, n = 409 }
+E["Nymrissa Wavecaller"]["Seriously Sharp Seashell"] = { hitRate = 0.156, tankOnly = false, share = 0.001, avgDmg = 44337, guid = 1292299, n = 409 }
+E["Nymrissa Wavecaller"]["Set Fire to the Pain"] = { hitRate = 0.012, tankOnly = false, share = 0, avgDmg = 123041, guid = 453286, n = 409 }
+E["Nymrissa Wavecaller"]["Shadow Word: Death"] = { hitRate = 0.034, tankOnly = false, share = 0, avgDmg = 104402, guid = 32409, n = 409 }
+E["Nymrissa Wavecaller"]["Shatter"] = { hitRate = 0.103, tankOnly = false, share = 0.037, avgDmg = 3456320, guid = 1313456, n = 409 }
+E["Nymrissa Wavecaller"]["Swirling Whirlpools"] = { hitRate = 0.171, tankOnly = false, share = 0.011, avgDmg = 628130, guid = 1258677, n = 409 }
+E["Nymrissa Wavecaller"]["Wild Bite"] = { hitRate = 0.139, tankOnly = false, share = 0.041, avgDmg = 2850799, guid = 1265425, n = 409 }
 E.ids[3379] = "Nymrissa Wavecaller"
 E["Sszorak"] = E["Sszorak"] or {}
-E["Sszorak"]["Blessing of Dawn"] = { hitRate = 0.013, tankOnly = false, share = 0.001, avgDmg = 2016045, guid = 210380, n = 451 }
-E["Sszorak"]["Melee"] = { hitRate = 0.078, tankOnly = false, share = 0.035, avgDmg = 8228564, guid = 1, n = 451 }
-E["Sszorak"]["Mutilate"] = { hitRate = 0.763, tankOnly = false, share = 0.066, avgDmg = 1578620, guid = 1285999, n = 451 }
-E["Sszorak"]["Mutilated Gash"] = { hitRate = 0.953, tankOnly = false, share = 0.315, avgDmg = 6028357, guid = 1285998, n = 451 }
-E["Sszorak"]["Raging Crosswinds"] = { hitRate = 0.016, tankOnly = false, share = 0.001, avgDmg = 662378, guid = 1285616, n = 451 }
-E["Sszorak"]["Ravage"] = { hitRate = 0.086, tankOnly = false, share = 0.012, avgDmg = 2504638, guid = 1277101, n = 451 }
-E["Sszorak"]["Refraction"] = { hitRate = 0.082, tankOnly = false, share = 0.008, avgDmg = 1790076, guid = 1309786, n = 451 }
-E["Sszorak"]["Tempest"] = { hitRate = 0.424, tankOnly = false, share = 0.049, avgDmg = 2107949, guid = 1287083, n = 451 }
-E["Sszorak"]["Ula'tek's Presence"] = { hitRate = 1, tankOnly = false, share = 0.345, avgDmg = 6302312, guid = 1285965, n = 451 }
-E["Sszorak"]["Venomous Surge"] = { hitRate = 0.494, tankOnly = false, share = 0.028, avgDmg = 1027294, guid = 1306120, n = 451 }
-E["Sszorak"]["Viscous Cyst"] = { hitRate = 0.916, tankOnly = false, share = 0.134, avgDmg = 2679098, guid = 1287205, n = 451 }
+E["Sszorak"]["Melee"] = { hitRate = 0.077, tankOnly = true, share = 0.034, avgDmg = 7277784, guid = 1, n = 375 }
+E["Sszorak"]["Mutilate"] = { hitRate = 0.755, tankOnly = false, share = 0.072, avgDmg = 1571012, guid = 1285999, n = 375 }
+E["Sszorak"]["Mutilated Gash"] = { hitRate = 0.883, tankOnly = false, share = 0.362, avgDmg = 6728909, guid = 1285998, n = 375 }
+E["Sszorak"]["Raging Crosswinds"] = { hitRate = 0.037, tankOnly = false, share = 0.001, avgDmg = 556014, guid = 1285616, n = 375 }
+E["Sszorak"]["Ravage"] = { hitRate = 0.091, tankOnly = false, share = 0.012, avgDmg = 2202334, guid = 1277101, n = 375 }
+E["Sszorak"]["Refraction"] = { hitRate = 0.077, tankOnly = false, share = 0.008, avgDmg = 1626026, guid = 1309786, n = 375 }
+E["Sszorak"]["Stagger"] = { hitRate = 0.013, tankOnly = true, share = 0.008, avgDmg = 9510975, guid = 124255, n = 375 }
+E["Sszorak"]["Tempest"] = { hitRate = 0.424, tankOnly = false, share = 0.045, avgDmg = 1756087, guid = 1287083, n = 375 }
+E["Sszorak"]["Ula'tek's Presence"] = { hitRate = 1, tankOnly = false, share = 0.32, avgDmg = 5251750, guid = 1285965, n = 375 }
+E["Sszorak"]["Venomous Surge"] = { hitRate = 0.381, tankOnly = false, share = 0.024, avgDmg = 1024121, guid = 1306120, n = 375 }
+E["Sszorak"]["Viscous Cyst"] = { hitRate = 0.808, tankOnly = false, share = 0.11, avgDmg = 2228498, guid = 1287205, n = 375 }
 E.ids[3420] = "Sszorak"
 E["The Coiled Altar"] = E["The Coiled Altar"] or {}
-E["The Coiled Altar"]["Axegrinder"] = { hitRate = 0.061, tankOnly = false, share = 0.004, avgDmg = 1280666, guid = 1285017, n = 377 }
-E["The Coiled Altar"]["Burning Rush"] = { hitRate = 0.013, tankOnly = false, share = 0.001, avgDmg = 1819240, guid = 111400, n = 377 }
-E["The Coiled Altar"]["Coalesced Venom"] = { hitRate = 0.984, tankOnly = false, share = 0.333, avgDmg = 7254627, guid = 1282408, n = 377 }
-E["The Coiled Altar"]["Corrupted Toxin"] = { hitRate = 0.061, tankOnly = true, share = 0.018, avgDmg = 6152001, guid = 1298795, n = 377 }
-E["The Coiled Altar"]["Dread Bolt"] = { hitRate = 0.045, tankOnly = true, share = 0.01, avgDmg = 4857809, guid = 1307184, n = 377 }
-E["The Coiled Altar"]["Dreadful Presence"] = { hitRate = 0.881, tankOnly = false, share = 0.188, avgDmg = 4575282, guid = 1288635, n = 377 }
-E["The Coiled Altar"]["Fangs of the Coiled Altar"] = { hitRate = 0.451, tankOnly = false, share = 0.014, avgDmg = 678144, guid = 1282512, n = 377 }
-E["The Coiled Altar"]["Gravebound"] = { hitRate = 0.061, tankOnly = false, share = 0.021, avgDmg = 7472937, guid = 1308330, n = 377 }
-E["The Coiled Altar"]["Guillotine"] = { hitRate = 0.016, tankOnly = false, share = 0.001, avgDmg = 1359460, guid = 1283594, n = 377 }
-E["The Coiled Altar"]["Melee"] = { hitRate = 0.085, tankOnly = true, share = 0.048, avgDmg = 12050314, guid = 1, n = 377 }
-E["The Coiled Altar"]["Refraction"] = { hitRate = 0.09, tankOnly = false, share = 0.01, avgDmg = 2306940, guid = 1309786, n = 377 }
-E["The Coiled Altar"]["Retaliatory Malice"] = { hitRate = 0.029, tankOnly = false, share = 0.001, avgDmg = 882634, guid = 1308323, n = 377 }
-E["The Coiled Altar"]["Soul Sever"] = { hitRate = 0.019, tankOnly = false, share = 0.002, avgDmg = 2101574, guid = 1312630, n = 377 }
-E["The Coiled Altar"]["Spirit Erasure"] = { hitRate = 0.801, tankOnly = false, share = 0.117, avgDmg = 3133805, guid = 1287722, n = 377 }
-E["The Coiled Altar"]["Venom Rupture"] = { hitRate = 0.955, tankOnly = false, share = 0.212, avgDmg = 4752816, guid = 1299838, n = 377 }
-E["The Coiled Altar"]["Venomfang"] = { hitRate = 0.167, tankOnly = false, share = 0.007, avgDmg = 936260, guid = 1306906, n = 377 }
-E["The Coiled Altar"]["Volatile Venom"] = { hitRate = 0.101, tankOnly = false, share = 0.006, avgDmg = 1374658, guid = 1282288, n = 377 }
-E["The Coiled Altar"]["Widow's Kiss"] = { hitRate = 0.032, tankOnly = false, share = 0.001, avgDmg = 388410, guid = 1283623, n = 377 }
+E["The Coiled Altar"]["Axegrinder"] = { hitRate = 0.087, tankOnly = false, share = 0.004, avgDmg = 909749, guid = 1285017, n = 391 }
+E["The Coiled Altar"]["Coalesced Venom"] = { hitRate = 0.995, tankOnly = false, share = 0.316, avgDmg = 6379584, guid = 1282408, n = 391 }
+E["The Coiled Altar"]["Corrupted Toxin"] = { hitRate = 0.054, tankOnly = true, share = 0.016, avgDmg = 6132977, guid = 1298795, n = 391 }
+E["The Coiled Altar"]["Death's Embrace"] = { hitRate = 0.015, tankOnly = false, share = 0, avgDmg = 395781, guid = 1299396, n = 391 }
+E["The Coiled Altar"]["Dread Bolt"] = { hitRate = 0.031, tankOnly = true, share = 0.007, avgDmg = 4305560, guid = 1307184, n = 391 }
+E["The Coiled Altar"]["Dreadful Presence"] = { hitRate = 0.908, tankOnly = false, share = 0.178, avgDmg = 3940039, guid = 1288635, n = 391 }
+E["The Coiled Altar"]["Fangs of the Coiled Altar"] = { hitRate = 0.376, tankOnly = false, share = 0.012, avgDmg = 633124, guid = 1282512, n = 391 }
+E["The Coiled Altar"]["Gravebound"] = { hitRate = 0.1, tankOnly = false, share = 0.069, avgDmg = 13819669, guid = 1308330, n = 391 }
+E["The Coiled Altar"]["Guillotine"] = { hitRate = 0.013, tankOnly = false, share = 0, avgDmg = 394630, guid = 1283594, n = 391 }
+E["The Coiled Altar"]["Melee"] = { hitRate = 0.097, tankOnly = false, share = 0.044, avgDmg = 9194703, guid = 1, n = 391 }
+E["The Coiled Altar"]["Refraction"] = { hitRate = 0.061, tankOnly = false, share = 0.006, avgDmg = 2033517, guid = 1309786, n = 391 }
+E["The Coiled Altar"]["Retaliatory Malice"] = { hitRate = 0.031, tankOnly = false, share = 0.001, avgDmg = 717904, guid = 1308323, n = 391 }
+E["The Coiled Altar"]["Sever"] = { hitRate = 0.013, tankOnly = false, share = 0.001, avgDmg = 1220638, guid = 1299684, n = 391 }
+E["The Coiled Altar"]["Spirit Erasure"] = { hitRate = 0.783, tankOnly = false, share = 0.121, avgDmg = 3113893, guid = 1287722, n = 391 }
+E["The Coiled Altar"]["Twinfang Toxin"] = { hitRate = 0.013, tankOnly = true, share = 0.002, avgDmg = 2964768, guid = 1300322, n = 391 }
+E["The Coiled Altar"]["Venom Rupture"] = { hitRate = 0.957, tankOnly = false, share = 0.197, avgDmg = 4142712, guid = 1299838, n = 391 }
+E["The Coiled Altar"]["Venomfang"] = { hitRate = 0.133, tankOnly = false, share = 0.006, avgDmg = 890575, guid = 1306906, n = 391 }
+E["The Coiled Altar"]["Volatile Venom"] = { hitRate = 0.187, tankOnly = false, share = 0.013, avgDmg = 1361369, guid = 1282288, n = 391 }
+E["The Coiled Altar"]["Widow's Kiss"] = { hitRate = 0.031, tankOnly = false, share = 0.001, avgDmg = 338565, guid = 1283623, n = 391 }
 E.ids[3429] = "The Coiled Altar"
 E["The Lost Explorers"] = E["The Lost Explorers"] or {}
-E["The Lost Explorers"]["Aftershock"] = { hitRate = 0.034, tankOnly = false, share = 0.001, avgDmg = 200832, guid = 1310500, n = 437 }
-E["The Lost Explorers"]["Blast Wave"] = { hitRate = 0.059, tankOnly = false, share = 0.009, avgDmg = 1854261, guid = 1305844, n = 437 }
-E["The Lost Explorers"]["Blink Nova"] = { hitRate = 0.95, tankOnly = false, share = 0.108, avgDmg = 1433426, guid = 1294334, n = 437 }
-E["The Lost Explorers"]["Burning Flames"] = { hitRate = 0.048, tankOnly = false, share = 0.003, avgDmg = 824120, guid = 1310667, n = 437 }
-E["The Lost Explorers"]["Elemental Explosion"] = { hitRate = 0.14, tankOnly = false, share = 0.005, avgDmg = 468652, guid = 1295952, n = 437 }
-E["The Lost Explorers"]["Evil Eyes"] = { hitRate = 0.059, tankOnly = false, share = 0.002, avgDmg = 487061, guid = 1292764, n = 437 }
-E["The Lost Explorers"]["Falling"] = { hitRate = 0.023, tankOnly = false, share = 0, avgDmg = 107939, guid = 3, n = 437 }
-E["The Lost Explorers"]["Fel Armor"] = { hitRate = 0.025, tankOnly = false, share = 0.001, avgDmg = 303183, guid = 387846, n = 437 }
-E["The Lost Explorers"]["Final Ascension"] = { hitRate = 0.16, tankOnly = false, share = 0.014, avgDmg = 1089362, guid = 1292780, n = 437 }
-E["The Lost Explorers"]["Malevolent Presence"] = { hitRate = 1, tankOnly = false, share = 0.479, avgDmg = 6029101, guid = 1295450, n = 437 }
-E["The Lost Explorers"]["Melee"] = { hitRate = 0.082, tankOnly = false, share = 0.099, avgDmg = 15068941, guid = 1, n = 437 }
-E["The Lost Explorers"]["Mighty Thud"] = { hitRate = 0.652, tankOnly = false, share = 0.046, avgDmg = 890148, guid = 1300237, n = 437 }
-E["The Lost Explorers"]["Piercing Frost"] = { hitRate = 0.039, tankOnly = false, share = 0.003, avgDmg = 1043122, guid = 1310662, n = 437 }
-E["The Lost Explorers"]["Refraction"] = { hitRate = 0.085, tankOnly = false, share = 0.007, avgDmg = 1003624, guid = 1309786, n = 437 }
-E["The Lost Explorers"]["Relic Rupture"] = { hitRate = 0.16, tankOnly = false, share = 0.007, avgDmg = 585996, guid = 1310027, n = 437 }
-E["The Lost Explorers"]["Seriously Sharp Seashell"] = { hitRate = 0.014, tankOnly = false, share = 0, avgDmg = 41790, guid = 1292299, n = 437 }
-E["The Lost Explorers"]["Shadow Breath"] = { hitRate = 0.023, tankOnly = false, share = 0.002, avgDmg = 1284705, guid = 1308238, n = 437 }
-E["The Lost Explorers"]["Shredding Shards"] = { hitRate = 0.076, tankOnly = true, share = 0.018, avgDmg = 3055517, guid = 1310616, n = 437 }
-E["The Lost Explorers"]["Splinters"] = { hitRate = 0.789, tankOnly = false, share = 0.167, avgDmg = 2654719, guid = 1308853, n = 437 }
-E["The Lost Explorers"]["Spreading Flames"] = { hitRate = 0.018, tankOnly = false, share = 0.001, avgDmg = 522811, guid = 1314061, n = 437 }
-E["The Lost Explorers"]["Stagger"] = { hitRate = 0.011, tankOnly = true, share = 0.008, avgDmg = 9296747, guid = 124255, n = 437 }
-E["The Lost Explorers"]["Stretch Time"] = { hitRate = 0.021, tankOnly = false, share = 0.002, avgDmg = 1039089, guid = 413924, n = 437 }
-E["The Lost Explorers"]["Throw Junk"] = { hitRate = 0.245, tankOnly = false, share = 0.014, avgDmg = 706012, guid = 1291935, n = 437 }
+E["The Lost Explorers"]["Aftershock"] = { hitRate = 0.065, tankOnly = false, share = 0.001, avgDmg = 149904, guid = 1310500, n = 370 }
+E["The Lost Explorers"]["Blast Wave"] = { hitRate = 0.046, tankOnly = false, share = 0.007, avgDmg = 1565981, guid = 1305844, n = 370 }
+E["The Lost Explorers"]["Blessing of Dawn"] = { hitRate = 0.019, tankOnly = false, share = 0.002, avgDmg = 1064906, guid = 210380, n = 370 }
+E["The Lost Explorers"]["Blink Nova"] = { hitRate = 0.962, tankOnly = false, share = 0.101, avgDmg = 1099511, guid = 1294334, n = 370 }
+E["The Lost Explorers"]["Burning Flames"] = { hitRate = 0.043, tankOnly = false, share = 0.004, avgDmg = 971548, guid = 1310667, n = 370 }
+E["The Lost Explorers"]["Elemental Explosion"] = { hitRate = 0.046, tankOnly = false, share = 0.002, avgDmg = 486832, guid = 1295952, n = 370 }
+E["The Lost Explorers"]["Evil Eyes"] = { hitRate = 0.076, tankOnly = false, share = 0.004, avgDmg = 520537, guid = 1292764, n = 370 }
+E["The Lost Explorers"]["Falling"] = { hitRate = 0.014, tankOnly = false, share = 0, avgDmg = 292016, guid = 3, n = 370 }
+E["The Lost Explorers"]["Fel Armor"] = { hitRate = 0.035, tankOnly = false, share = 0.001, avgDmg = 338508, guid = 387846, n = 370 }
+E["The Lost Explorers"]["Final Ascension"] = { hitRate = 0.114, tankOnly = false, share = 0.017, avgDmg = 1574288, guid = 1292780, n = 370 }
+E["The Lost Explorers"]["Malevolent Presence"] = { hitRate = 1, tankOnly = false, share = 0.462, avgDmg = 4855816, guid = 1295450, n = 370 }
+E["The Lost Explorers"]["Melee"] = { hitRate = 0.103, tankOnly = false, share = 0.103, avgDmg = 10529028, guid = 1, n = 370 }
+E["The Lost Explorers"]["Mighty Thud"] = { hitRate = 0.67, tankOnly = false, share = 0.056, avgDmg = 871314, guid = 1300237, n = 370 }
+E["The Lost Explorers"]["Piercing Frost"] = { hitRate = 0.016, tankOnly = false, share = 0.003, avgDmg = 1650535, guid = 1310662, n = 370 }
+E["The Lost Explorers"]["Refraction"] = { hitRate = 0.065, tankOnly = false, share = 0.006, avgDmg = 919486, guid = 1309786, n = 370 }
+E["The Lost Explorers"]["Relic Rupture"] = { hitRate = 0.368, tankOnly = false, share = 0.022, avgDmg = 631968, guid = 1310027, n = 370 }
+E["The Lost Explorers"]["Seriously Sharp Seashell"] = { hitRate = 0.024, tankOnly = false, share = 0, avgDmg = 46179, guid = 1292299, n = 370 }
+E["The Lost Explorers"]["Shredding Shards"] = { hitRate = 0.078, tankOnly = false, share = 0.019, avgDmg = 2553953, guid = 1310616, n = 370 }
+E["The Lost Explorers"]["Splinters"] = { hitRate = 0.743, tankOnly = false, share = 0.166, avgDmg = 2341317, guid = 1308853, n = 370 }
+E["The Lost Explorers"]["Spreading Flames"] = { hitRate = 0.043, tankOnly = false, share = 0.006, avgDmg = 1473031, guid = 1314061, n = 370 }
+E["The Lost Explorers"]["Stretch Time"] = { hitRate = 0.027, tankOnly = false, share = 0.002, avgDmg = 743297, guid = 413924, n = 370 }
+E["The Lost Explorers"]["Throw Junk"] = { hitRate = 0.246, tankOnly = false, share = 0.016, avgDmg = 690294, guid = 1291935, n = 370 }
 E.ids[3497] = "The Lost Explorers"
 E["The Twin Fangs"] = E["The Twin Fangs"] or {}
-E["The Twin Fangs"]["Blessing of Dawn"] = { hitRate = 0.012, tankOnly = false, share = 0.001, avgDmg = 1638512, guid = 210380, n = 418 }
-E["The Twin Fangs"]["Burning Rush"] = { hitRate = 0.014, tankOnly = false, share = 0.001, avgDmg = 2070264, guid = 111400, n = 418 }
-E["The Twin Fangs"]["Caustic Deluge"] = { hitRate = 0.112, tankOnly = false, share = 0.019, avgDmg = 3943257, guid = 1289237, n = 418 }
-E["The Twin Fangs"]["Caustic Globule"] = { hitRate = 0.39, tankOnly = false, share = 0.022, avgDmg = 1291129, guid = 1289201, n = 418 }
-E["The Twin Fangs"]["Coiling Ichor"] = { hitRate = 0.844, tankOnly = false, share = 0.075, avgDmg = 2032756, guid = 1290878, n = 418 }
-E["The Twin Fangs"]["Congealed Gore"] = { hitRate = 0.012, tankOnly = false, share = 0.001, avgDmg = 1542678, guid = 1292552, n = 418 }
-E["The Twin Fangs"]["Deadly Venom"] = { hitRate = 0.043, tankOnly = false, share = 0.003, avgDmg = 1518055, guid = 1297338, n = 418 }
-E["The Twin Fangs"]["Eternal Venom"] = { hitRate = 0.959, tankOnly = false, share = 0.27, avgDmg = 6448989, guid = 1290480, n = 418 }
-E["The Twin Fangs"]["Melee"] = { hitRate = 0.086, tankOnly = false, share = 0.075, avgDmg = 19925550, guid = 1, n = 418 }
-E["The Twin Fangs"]["Ravenous Feast"] = { hitRate = 0.452, tankOnly = false, share = 0.04, avgDmg = 2048024, guid = 1290662, n = 418 }
-E["The Twin Fangs"]["Refraction"] = { hitRate = 0.069, tankOnly = false, share = 0.006, avgDmg = 2060437, guid = 1309786, n = 418 }
-E["The Twin Fangs"]["Sanguine Storm"] = { hitRate = 0.019, tankOnly = false, share = 0.001, avgDmg = 993676, guid = 1306876, n = 418 }
-E["The Twin Fangs"]["Stir the Depths"] = { hitRate = 0.782, tankOnly = false, share = 0.043, avgDmg = 1269545, guid = 1292806, n = 418 }
-E["The Twin Fangs"]["Stone Breaker"] = { hitRate = 0.074, tankOnly = false, share = 0.009, avgDmg = 2867968, guid = 1289153, n = 418 }
-E["The Twin Fangs"]["Stretch Time"] = { hitRate = 0.017, tankOnly = false, share = 0.001, avgDmg = 1904285, guid = 413924, n = 418 }
-E["The Twin Fangs"]["Toxic Fumes"] = { hitRate = 1, tankOnly = false, share = 0.427, avgDmg = 9800639, guid = 1294976, n = 418 }
-E["The Twin Fangs"]["Venomous Emergence"] = { hitRate = 0.022, tankOnly = false, share = 0, avgDmg = 89902, guid = 1308122, n = 418 }
-E["The Twin Fangs"]["Vile Flood"] = { hitRate = 0.012, tankOnly = false, share = 0, avgDmg = 701032, guid = 1294605, n = 418 }
+E["The Twin Fangs"]["Blessing of Dawn"] = { hitRate = 0.013, tankOnly = false, share = 0.001, avgDmg = 1670380, guid = 210380, n = 381 }
+E["The Twin Fangs"]["Caustic Deluge"] = { hitRate = 0.118, tankOnly = false, share = 0.02, avgDmg = 2826743, guid = 1289237, n = 381 }
+E["The Twin Fangs"]["Caustic Globule"] = { hitRate = 0.438, tankOnly = false, share = 0.029, avgDmg = 1137832, guid = 1289201, n = 381 }
+E["The Twin Fangs"]["Coiling Ichor"] = { hitRate = 0.827, tankOnly = false, share = 0.081, avgDmg = 1686035, guid = 1290878, n = 381 }
+E["The Twin Fangs"]["Corrosive Spit"] = { hitRate = 0.034, tankOnly = false, share = 0.001, avgDmg = 528816, guid = 1293295, n = 381 }
+E["The Twin Fangs"]["Deadly Venom"] = { hitRate = 0.024, tankOnly = false, share = 0.002, avgDmg = 1438488, guid = 1297338, n = 381 }
+E["The Twin Fangs"]["Eternal Venom"] = { hitRate = 0.976, tankOnly = false, share = 0.256, avgDmg = 4487271, guid = 1290480, n = 381 }
+E["The Twin Fangs"]["Melee"] = { hitRate = 0.081, tankOnly = false, share = 0.068, avgDmg = 14405077, guid = 1, n = 381 }
+E["The Twin Fangs"]["Ravenous Feast"] = { hitRate = 0.441, tankOnly = false, share = 0.038, avgDmg = 1456102, guid = 1290662, n = 381 }
+E["The Twin Fangs"]["Refraction"] = { hitRate = 0.052, tankOnly = false, share = 0.005, avgDmg = 1495165, guid = 1309786, n = 381 }
+E["The Twin Fangs"]["Stir the Depths"] = { hitRate = 0.793, tankOnly = false, share = 0.045, avgDmg = 965997, guid = 1292806, n = 381 }
+E["The Twin Fangs"]["Stone Breaker"] = { hitRate = 0.081, tankOnly = false, share = 0.009, avgDmg = 1927268, guid = 1310371, n = 381 }
+E["The Twin Fangs"]["Toxic Fumes"] = { hitRate = 1, tankOnly = false, share = 0.441, avgDmg = 7551190, guid = 1294976, n = 381 }
+E["The Twin Fangs"]["Venomous Emergence"] = { hitRate = 0.021, tankOnly = false, share = 0, avgDmg = 100236, guid = 1308122, n = 381 }
+E["The Twin Fangs"]["Vile Flood"] = { hitRate = 0.013, tankOnly = false, share = 0.001, avgDmg = 688643, guid = 1294605, n = 381 }
 E.ids[3421] = "The Twin Fangs"
 E["Ula'tek"] = E["Ula'tek"] or {}
-E["Ula'tek"]["Acidic Expulsion"] = { hitRate = 0.257, tankOnly = false, share = 0.022, avgDmg = 2694700, guid = 1313531, n = 420 }
-E["Ula'tek"]["Blight Vein"] = { hitRate = 0.245, tankOnly = false, share = 0.015, avgDmg = 1918570, guid = 1317955, n = 420 }
-E["Ula'tek"]["Caustic Waves"] = { hitRate = 0.14, tankOnly = false, share = 0.013, avgDmg = 2833330, guid = 1292403, n = 420 }
-E["Ula'tek"]["Deadly Venom"] = { hitRate = 0.031, tankOnly = false, share = 0.001, avgDmg = 876591, guid = 1297338, n = 420 }
-E["Ula'tek"]["Malignant Shell"] = { hitRate = 0.343, tankOnly = false, share = 0.031, avgDmg = 2876491, guid = 1297213, n = 420 }
-E["Ula'tek"]["Melee"] = { hitRate = 0.098, tankOnly = false, share = 0.049, avgDmg = 15975966, guid = 1, n = 420 }
-E["Ula'tek"]["Mephitic Thrash"] = { hitRate = 0.119, tankOnly = false, share = 0.005, avgDmg = 1250926, guid = 1296301, n = 420 }
-E["Ula'tek"]["Mother's Wrath"] = { hitRate = 0.064, tankOnly = true, share = 0.015, avgDmg = 7643745, guid = 1298369, n = 420 }
-E["Ula'tek"]["Necrotic Vapors"] = { hitRate = 1, tankOnly = false, share = 0.526, avgDmg = 16717199, guid = 1286835, n = 420 }
-E["Ula'tek"]["Poisonous Bite"] = { hitRate = 0.012, tankOnly = true, share = 0.002, avgDmg = 4791701, guid = 1287032, n = 420 }
-E["Ula'tek"]["Putrid Membrane"] = { hitRate = 0.169, tankOnly = false, share = 0.02, avgDmg = 3692288, guid = 1308275, n = 420 }
-E["Ula'tek"]["Rage of the Shackled"] = { hitRate = 0.821, tankOnly = false, share = 0.078, avgDmg = 3014949, guid = 1307367, n = 420 }
-E["Ula'tek"]["Refraction"] = { hitRate = 0.1, tankOnly = false, share = 0.013, avgDmg = 4148065, guid = 1309786, n = 420 }
-E["Ula'tek"]["Serpent's Bite"] = { hitRate = 0.136, tankOnly = false, share = 0.012, avgDmg = 2860968, guid = 1293146, n = 420 }
-E["Ula'tek"]["Spectral Coils"] = { hitRate = 0.905, tankOnly = false, share = 0.086, avgDmg = 3034117, guid = 1287265, n = 420 }
-E["Ula'tek"]["Stagger"] = { hitRate = 0.014, tankOnly = true, share = 0.007, avgDmg = 16164130, guid = 124255, n = 420 }
-E["Ula'tek"]["Stone Venom"] = { hitRate = 0.076, tankOnly = true, share = 0.066, avgDmg = 27474917, guid = 1298418, n = 420 }
-E["Ula'tek"]["Time Dilation"] = { hitRate = 0.012, tankOnly = false, share = 0.002, avgDmg = 4718727, guid = 361029, n = 420 }
-E["Ula'tek"]["Volatile Purge"] = { hitRate = 0.343, tankOnly = false, share = 0.034, avgDmg = 3112559, guid = 1316357, n = 420 }
+E["Ula'tek"]["Acidic Expulsion"] = { hitRate = 0.209, tankOnly = false, share = 0.019, avgDmg = 2445182, guid = 1313531, n = 383 }
+E["Ula'tek"]["Blight Vein"] = { hitRate = 0.196, tankOnly = false, share = 0.011, avgDmg = 1585248, guid = 1317955, n = 383 }
+E["Ula'tek"]["Caustic Waves"] = { hitRate = 0.154, tankOnly = false, share = 0.012, avgDmg = 2091893, guid = 1292403, n = 383 }
+E["Ula'tek"]["Deadly Venom"] = { hitRate = 0.057, tankOnly = false, share = 0.002, avgDmg = 885885, guid = 1297338, n = 383 }
+E["Ula'tek"]["Malignant Shell"] = { hitRate = 0.324, tankOnly = false, share = 0.033, avgDmg = 2764344, guid = 1297213, n = 383 }
+E["Ula'tek"]["Melee"] = { hitRate = 0.089, tankOnly = false, share = 0.06, avgDmg = 18248461, guid = 1, n = 383 }
+E["Ula'tek"]["Mephitic Thrash"] = { hitRate = 0.303, tankOnly = false, share = 0.013, avgDmg = 1169780, guid = 1296301, n = 383 }
+E["Ula'tek"]["Mother's Wrath"] = { hitRate = 0.073, tankOnly = true, share = 0.02, avgDmg = 7287010, guid = 1298369, n = 383 }
+E["Ula'tek"]["Necrotic Vapors"] = { hitRate = 1, tankOnly = false, share = 0.525, avgDmg = 14225657, guid = 1286835, n = 383 }
+E["Ula'tek"]["Omnium Folio"] = { hitRate = 0.018, tankOnly = false, share = 0, avgDmg = 10610, guid = 1302265, n = 383 }
+E["Ula'tek"]["Poisonous Bite"] = { hitRate = 0.021, tankOnly = true, share = 0.004, avgDmg = 4962910, guid = 1287032, n = 383 }
+E["Ula'tek"]["Putrid Membrane"] = { hitRate = 0.326, tankOnly = false, share = 0.042, avgDmg = 3481398, guid = 1308275, n = 383 }
+E["Ula'tek"]["Rage of the Shackled"] = { hitRate = 0.786, tankOnly = false, share = 0.075, avgDmg = 2581004, guid = 1307367, n = 383 }
+E["Ula'tek"]["Refraction"] = { hitRate = 0.052, tankOnly = false, share = 0.006, avgDmg = 3174156, guid = 1309786, n = 383 }
+E["Ula'tek"]["Serpent's Bite"] = { hitRate = 0.013, tankOnly = false, share = 0.001, avgDmg = 2784719, guid = 1293146, n = 383 }
+E["Ula'tek"]["Spectral Coils"] = { hitRate = 0.898, tankOnly = false, share = 0.081, avgDmg = 2444744, guid = 1287265, n = 383 }
+E["Ula'tek"]["Stone Venom"] = { hitRate = 0.078, tankOnly = true, share = 0.063, avgDmg = 21913987, guid = 1298418, n = 383 }
+E["Ula'tek"]["Volatile Purge"] = { hitRate = 0.253, tankOnly = false, share = 0.024, avgDmg = 2550000, guid = 1316357, n = 383 }
 E.ids[3492] = "Ula'tek"
 E["Vashnik the Malignant"] = E["Vashnik the Malignant"] or {}
-E["Vashnik the Malignant"]["Burning Presence"] = { hitRate = 0.652, tankOnly = false, share = 0.111, avgDmg = 1844220, guid = 1305901, n = 431 }
-E["Vashnik the Malignant"]["Catalytic Bile"] = { hitRate = 0.016, tankOnly = false, share = 0.001, avgDmg = 372543, guid = 1282616, n = 431 }
-E["Vashnik the Malignant"]["Caustic Explosion"] = { hitRate = 0.872, tankOnly = false, share = 0.144, avgDmg = 1794432, guid = 1295209, n = 431 }
-E["Vashnik the Malignant"]["Caustic Surge"] = { hitRate = 0.826, tankOnly = false, share = 0.114, avgDmg = 1501854, guid = 1285979, n = 431 }
-E["Vashnik the Malignant"]["Deadly Venom"] = { hitRate = 0.016, tankOnly = false, share = 0.001, avgDmg = 449330, guid = 1297338, n = 431 }
-E["Vashnik the Malignant"]["Dripping Fangs"] = { hitRate = 0.079, tankOnly = true, share = 0.05, avgDmg = 6916883, guid = 1280934, n = 431 }
-E["Vashnik the Malignant"]["Exploding Infection"] = { hitRate = 0.037, tankOnly = false, share = 0.006, avgDmg = 1709072, guid = 1295173, n = 431 }
-E["Vashnik the Malignant"]["Malignant Catalyst"] = { hitRate = 0.139, tankOnly = false, share = 0.014, avgDmg = 1115437, guid = 1282525, n = 431 }
-E["Vashnik the Malignant"]["Melee"] = { hitRate = 0.079, tankOnly = true, share = 0.071, avgDmg = 9785300, guid = 1, n = 431 }
-E["Vashnik the Malignant"]["Plague Froth"] = { hitRate = 0.754, tankOnly = false, share = 0.162, avgDmg = 2339968, guid = 1281925, n = 431 }
-E["Vashnik the Malignant"]["Plague Wave"] = { hitRate = 0.362, tankOnly = false, share = 0.059, avgDmg = 1771170, guid = 1295798, n = 431 }
-E["Vashnik the Malignant"]["Refraction"] = { hitRate = 0.049, tankOnly = false, share = 0.008, avgDmg = 1729681, guid = 1309786, n = 431 }
-E["Vashnik the Malignant"]["Toxic Vapor"] = { hitRate = 0.998, tankOnly = false, share = 0.255, avgDmg = 2775979, guid = 1284561, n = 431 }
+E["Vashnik the Malignant"]["Burning Presence"] = { hitRate = 0.572, tankOnly = false, share = 0.085, avgDmg = 1241451, guid = 1305901, n = 390 }
+E["Vashnik the Malignant"]["Catalytic Bile"] = { hitRate = 0.054, tankOnly = false, share = 0.005, avgDmg = 763231, guid = 1282616, n = 390 }
+E["Vashnik the Malignant"]["Caustic Explosion"] = { hitRate = 0.879, tankOnly = false, share = 0.147, avgDmg = 1401239, guid = 1295209, n = 390 }
+E["Vashnik the Malignant"]["Caustic Surge"] = { hitRate = 0.872, tankOnly = false, share = 0.134, avgDmg = 1283623, guid = 1285979, n = 390 }
+E["Vashnik the Malignant"]["Dripping Fangs"] = { hitRate = 0.077, tankOnly = true, share = 0.045, avgDmg = 4900098, guid = 1280934, n = 390 }
+E["Vashnik the Malignant"]["Exploding Infection"] = { hitRate = 0.036, tankOnly = false, share = 0.008, avgDmg = 1961669, guid = 1295173, n = 390 }
+E["Vashnik the Malignant"]["Malignant Catalyst"] = { hitRate = 0.051, tankOnly = false, share = 0.006, avgDmg = 900222, guid = 1282525, n = 390 }
+E["Vashnik the Malignant"]["Melee"] = { hitRate = 0.077, tankOnly = true, share = 0.069, avgDmg = 7533349, guid = 1, n = 390 }
+E["Vashnik the Malignant"]["Plague Froth"] = { hitRate = 0.731, tankOnly = false, share = 0.158, avgDmg = 1812537, guid = 1281925, n = 390 }
+E["Vashnik the Malignant"]["Plague Wave"] = { hitRate = 0.487, tankOnly = false, share = 0.093, avgDmg = 1601781, guid = 1295798, n = 390 }
+E["Vashnik the Malignant"]["Refraction"] = { hitRate = 0.069, tankOnly = false, share = 0.01, avgDmg = 1220777, guid = 1309786, n = 390 }
+E["Vashnik the Malignant"]["Toxic Vapor"] = { hitRate = 0.997, tankOnly = false, share = 0.232, avgDmg = 1944098, guid = 1284561, n = 390 }
 E.ids[3455] = "Vashnik the Malignant"

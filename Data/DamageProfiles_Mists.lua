@@ -6,196 +6,190 @@
 -- taker's typical damage from it (per-taker, not per-hit - the table
 -- has no hit counts). Feeds DeathCause (why a player died) and mechanic
 -- coaching (names + impact of the avoidable ability a player ate).
--- Generated 2026-11-06 - Siege of Orgrimmar.
+-- Generated 2026-12-06 - Siege of Orgrimmar.
 local _, TP = ...
 
 TP.DAMAGE_PROFILES = TP.DAMAGE_PROFILES or {}
 TP.DAMAGE_PROFILES.ids = TP.DAMAGE_PROFILES.ids or {}
 local E = TP.DAMAGE_PROFILES
 E["Fallen Protectors"] = E["Fallen Protectors"] or {}
-E["Fallen Protectors"]["Calamity"] = { hitRate = 0.532, tankOnly = false, share = 0.044, avgDmg = 635217, guid = 143493, n = 109 }
-E["Fallen Protectors"]["Corruption Kick"] = { hitRate = 0.156, tankOnly = false, share = 0.012, avgDmg = 605806, guid = 143010, n = 109 }
-E["Fallen Protectors"]["Corruption Shock"] = { hitRate = 0.083, tankOnly = false, share = 0.007, avgDmg = 666347, guid = 144018, n = 109 }
-E["Fallen Protectors"]["Dark Meditation"] = { hitRate = 1, tankOnly = false, share = 0.18, avgDmg = 1387977, guid = 143559, n = 109 }
-E["Fallen Protectors"]["Defiled Ground"] = { hitRate = 0.22, tankOnly = false, share = 0.067, avgDmg = 2341755, guid = 144357, n = 109 }
-E["Fallen Protectors"]["Garrote"] = { hitRate = 0.321, tankOnly = false, share = 0.079, avgDmg = 1890416, guid = 143198, n = 109 }
-E["Fallen Protectors"]["Inferno Strike"] = { hitRate = 0.55, tankOnly = false, share = 0.057, avgDmg = 802906, guid = 143962, n = 109 }
-E["Fallen Protectors"]["Mark of Anguish"] = { hitRate = 0.294, tankOnly = false, share = 0.055, avgDmg = 1451599, guid = 144365, n = 109 }
-E["Fallen Protectors"]["Melee"] = { hitRate = 0.257, tankOnly = false, share = 0.21, avgDmg = 6271715, guid = 1, n = 109 }
-E["Fallen Protectors"]["Noxious Poison"] = { hitRate = 0.101, tankOnly = false, share = 0.016, avgDmg = 1227540, guid = 144367, n = 109 }
-E["Fallen Protectors"]["Sha Sear"] = { hitRate = 0.706, tankOnly = false, share = 0.134, avgDmg = 1461190, guid = 143424, n = 109 }
-E["Fallen Protectors"]["Shadow Word: Bane"] = { hitRate = 0.55, tankOnly = false, share = 0.091, avgDmg = 1266020, guid = 143434, n = 109 }
-E["Fallen Protectors"]["Vengeful Strikes"] = { hitRate = 0.165, tankOnly = false, share = 0.032, avgDmg = 1474841, guid = 144397, n = 109 }
+E["Fallen Protectors"]["Calamity"] = { hitRate = 0.455, tankOnly = false, share = 0.028, avgDmg = 463301, guid = 143493, n = 110 }
+E["Fallen Protectors"]["Corruption Kick"] = { hitRate = 0.127, tankOnly = false, share = 0.012, avgDmg = 675479, guid = 143009, n = 110 }
+E["Fallen Protectors"]["Corruption Shock"] = { hitRate = 0.091, tankOnly = false, share = 0.007, avgDmg = 612103, guid = 144018, n = 110 }
+E["Fallen Protectors"]["Dark Meditation"] = { hitRate = 1, tankOnly = false, share = 0.184, avgDmg = 1378351, guid = 143559, n = 110 }
+E["Fallen Protectors"]["Defiled Ground"] = { hitRate = 0.3, tankOnly = false, share = 0.125, avgDmg = 3114430, guid = 144357, n = 110 }
+E["Fallen Protectors"]["Garrote"] = { hitRate = 0.3, tankOnly = false, share = 0.06, avgDmg = 1499019, guid = 143198, n = 110 }
+E["Fallen Protectors"]["Inferno Strike"] = { hitRate = 0.582, tankOnly = false, share = 0.057, avgDmg = 726789, guid = 143962, n = 110 }
+E["Fallen Protectors"]["Instant Poison"] = { hitRate = 0.055, tankOnly = true, share = 0.004, avgDmg = 566666, guid = 143224, n = 110 }
+E["Fallen Protectors"]["Mark of Anguish"] = { hitRate = 0.236, tankOnly = false, share = 0.056, avgDmg = 1773658, guid = 144365, n = 110 }
+E["Fallen Protectors"]["Melee"] = { hitRate = 0.264, tankOnly = false, share = 0.191, avgDmg = 5414392, guid = 1, n = 110 }
+E["Fallen Protectors"]["Sha Sear"] = { hitRate = 0.664, tankOnly = false, share = 0.131, avgDmg = 1473070, guid = 143424, n = 110 }
+E["Fallen Protectors"]["Shadow Word: Bane"] = { hitRate = 0.591, tankOnly = false, share = 0.102, avgDmg = 1290092, guid = 143434, n = 110 }
+E["Fallen Protectors"]["Vengeful Strikes"] = { hitRate = 0.182, tankOnly = false, share = 0.03, avgDmg = 1239246, guid = 144397, n = 110 }
 E.ids[51598] = "Fallen Protectors"
 E["Galakras"] = E["Galakras"] or {}
-E["Galakras"]["Bombard"] = { hitRate = 0.034, tankOnly = false, share = 0.002, avgDmg = 661573, guid = 148311, n = 146 }
-E["Galakras"]["Drakefire"] = { hitRate = 0.651, tankOnly = false, share = 0.123, avgDmg = 2380740, guid = 148560, n = 146 }
-E["Galakras"]["Falling"] = { hitRate = 0.062, tankOnly = false, share = 0.004, avgDmg = 803119, guid = 3, n = 146 }
-E["Galakras"]["Flame Arrows"] = { hitRate = 0.219, tankOnly = false, share = 0.053, avgDmg = 3032136, guid = 146764, n = 146 }
-E["Galakras"]["Flames of Galakrond"] = { hitRate = 0.733, tankOnly = false, share = 0.198, avgDmg = 3396866, guid = 147029, n = 146 }
-E["Galakras"]["Fracture"] = { hitRate = 0.13, tankOnly = false, share = 0.294, avgDmg = 28369197, guid = 146901, n = 146 }
-E["Galakras"]["Melee"] = { hitRate = 0.192, tankOnly = false, share = 0.123, avgDmg = 8045995, guid = 1, n = 146 }
-E["Galakras"]["Pulsing Flames"] = { hitRate = 0.623, tankOnly = false, share = 0.082, avgDmg = 1657751, guid = 147043, n = 146 }
-E["Galakras"]["Shattering Roar"] = { hitRate = 0.555, tankOnly = false, share = 0.075, avgDmg = 1694285, guid = 147204, n = 146 }
-E["Galakras"]["Shoot"] = { hitRate = 0.055, tankOnly = false, share = 0.008, avgDmg = 1841466, guid = 146773, n = 146 }
-E["Galakras"]["Tidal Wave"] = { hitRate = 0.096, tankOnly = false, share = 0.01, avgDmg = 1341821, guid = 147820, n = 146 }
-E["Galakras"]["Venom Bolt Volley"] = { hitRate = 0.205, tankOnly = false, share = 0.006, avgDmg = 337494, guid = 147713, n = 146 }
+E["Galakras"]["Bombard"] = { hitRate = 0.056, tankOnly = false, share = 0.004, avgDmg = 1001190, guid = 148311, n = 142 }
+E["Galakras"]["Drakefire"] = { hitRate = 0.563, tankOnly = false, share = 0.07, avgDmg = 1695142, guid = 148560, n = 142 }
+E["Galakras"]["Flame Arrows"] = { hitRate = 0.204, tankOnly = false, share = 0.045, avgDmg = 3039339, guid = 146764, n = 142 }
+E["Galakras"]["Flames of Galakrond"] = { hitRate = 0.754, tankOnly = false, share = 0.2, avgDmg = 3645318, guid = 147029, n = 142 }
+E["Galakras"]["Fracture"] = { hitRate = 0.127, tankOnly = false, share = 0.335, avgDmg = 36281592, guid = 146901, n = 142 }
+E["Galakras"]["Melee"] = { hitRate = 0.204, tankOnly = false, share = 0.119, avgDmg = 7969777, guid = 1, n = 142 }
+E["Galakras"]["Pulsing Flames"] = { hitRate = 0.669, tankOnly = false, share = 0.089, avgDmg = 1833953, guid = 147043, n = 142 }
+E["Galakras"]["Shattering Roar"] = { hitRate = 0.599, tankOnly = false, share = 0.08, avgDmg = 1834765, guid = 147204, n = 142 }
+E["Galakras"]["Shoot"] = { hitRate = 0.049, tankOnly = false, share = 0.007, avgDmg = 1922088, guid = 146773, n = 142 }
+E["Galakras"]["Stagger"] = { hitRate = 0.035, tankOnly = true, share = 0.024, avgDmg = 9468933, guid = 124255, n = 142 }
+E["Galakras"]["Tidal Wave"] = { hitRate = 0.148, tankOnly = false, share = 0.012, avgDmg = 1132573, guid = 147820, n = 142 }
+E["Galakras"]["Venom Bolt Volley"] = { hitRate = 0.282, tankOnly = false, share = 0.008, avgDmg = 399015, guid = 147713, n = 142 }
 E.ids[51622] = "Galakras"
 E["Garrosh Hellscream"] = E["Garrosh Hellscream"] or {}
-E["Garrosh Hellscream"]["Annihilate"] = { hitRate = 0.98, tankOnly = false, share = 0.237, avgDmg = 2903142, guid = 144969, n = 100 }
-E["Garrosh Hellscream"]["Desecrate"] = { hitRate = 0.56, tankOnly = false, share = 0.027, avgDmg = 575625, guid = 144758, n = 100 }
-E["Garrosh Hellscream"]["Desecrated"] = { hitRate = 0.82, tankOnly = false, share = 0.129, avgDmg = 1892090, guid = 144762, n = 100 }
-E["Garrosh Hellscream"]["Embodied Doubt"] = { hitRate = 0.07, tankOnly = false, share = 0.004, avgDmg = 626756, guid = 145275, n = 100 }
-E["Garrosh Hellscream"]["Empowered Gripping Despair"] = { hitRate = 0.11, tankOnly = true, share = 0.018, avgDmg = 1955213, guid = 145195, n = 100 }
-E["Garrosh Hellscream"]["Exploding Iron Star"] = { hitRate = 0.36, tankOnly = false, share = 0.013, avgDmg = 426390, guid = 144798, n = 100 }
-E["Garrosh Hellscream"]["Frost Fever"] = { hitRate = 0.05, tankOnly = false, share = 0.003, avgDmg = 643728, guid = 55095, n = 100 }
-E["Garrosh Hellscream"]["Gripping Despair"] = { hitRate = 0.16, tankOnly = true, share = 0.096, avgDmg = 7210743, guid = 145183, n = 100 }
-E["Garrosh Hellscream"]["Melee"] = { hitRate = 0.33, tankOnly = false, share = 0.237, avgDmg = 8621198, guid = 1, n = 100 }
-E["Garrosh Hellscream"]["Whirling Corruption"] = { hitRate = 0.98, tankOnly = false, share = 0.201, avgDmg = 2466375, guid = 144989, n = 100 }
+E["Garrosh Hellscream"]["Annihilate"] = { hitRate = 0.99, tankOnly = false, share = 0.239, avgDmg = 2628005, guid = 144969, n = 100 }
+E["Garrosh Hellscream"]["Desecrate"] = { hitRate = 0.49, tankOnly = false, share = 0.023, avgDmg = 521369, guid = 144758, n = 100 }
+E["Garrosh Hellscream"]["Desecrated"] = { hitRate = 0.86, tankOnly = false, share = 0.157, avgDmg = 1986428, guid = 144762, n = 100 }
+E["Garrosh Hellscream"]["Empowered Gripping Despair"] = { hitRate = 0.09, tankOnly = true, share = 0.013, avgDmg = 1597784, guid = 145195, n = 100 }
+E["Garrosh Hellscream"]["Exploding Iron Star"] = { hitRate = 0.39, tankOnly = false, share = 0.013, avgDmg = 349599, guid = 144798, n = 100 }
+E["Garrosh Hellscream"]["Frost Fever"] = { hitRate = 0.05, tankOnly = false, share = 0.004, avgDmg = 827300, guid = 55095, n = 100 }
+E["Garrosh Hellscream"]["Gripping Despair"] = { hitRate = 0.15, tankOnly = true, share = 0.1, avgDmg = 7277948, guid = 145183, n = 100 }
+E["Garrosh Hellscream"]["Melee"] = { hitRate = 0.32, tankOnly = false, share = 0.195, avgDmg = 6634411, guid = 1, n = 100 }
+E["Garrosh Hellscream"]["Thrash"] = { hitRate = 0.05, tankOnly = false, share = 0.004, avgDmg = 865803, guid = 77758, n = 100 }
+E["Garrosh Hellscream"]["Whirling Corruption"] = { hitRate = 0.98, tankOnly = false, share = 0.202, avgDmg = 2248191, guid = 144989, n = 100 }
 E.ids[51623] = "Garrosh Hellscream"
 E["General Nazgrim"] = E["General Nazgrim"] or {}
-E["General Nazgrim"]["Aftershock"] = { hitRate = 0.089, tankOnly = false, share = 0.007, avgDmg = 477109, guid = 143712, n = 112 }
-E["General Nazgrim"]["Arcane Shock"] = { hitRate = 0.295, tankOnly = false, share = 0.019, avgDmg = 404911, guid = 143432, n = 112 }
-E["General Nazgrim"]["Backstab"] = { hitRate = 0.08, tankOnly = false, share = 0.008, avgDmg = 613054, guid = 143481, n = 112 }
-E["General Nazgrim"]["Bonecracker"] = { hitRate = 0.661, tankOnly = false, share = 0.227, avgDmg = 2144778, guid = 143638, n = 112 }
-E["General Nazgrim"]["Heroic Shockwave"] = { hitRate = 0.446, tankOnly = false, share = 0.032, avgDmg = 452273, guid = 143716, n = 112 }
-E["General Nazgrim"]["Ironstorm"] = { hitRate = 0.411, tankOnly = false, share = 0.031, avgDmg = 475271, guid = 143421, n = 112 }
-E["General Nazgrim"]["Magistrike"] = { hitRate = 0.277, tankOnly = false, share = 0.017, avgDmg = 376447, guid = 143431, n = 112 }
-E["General Nazgrim"]["Melee"] = { hitRate = 0.464, tankOnly = false, share = 0.238, avgDmg = 3205960, guid = 1, n = 112 }
-E["General Nazgrim"]["Ravager"] = { hitRate = 0.446, tankOnly = false, share = 0.071, avgDmg = 987803, guid = 143873, n = 112 }
-E["General Nazgrim"]["Stagger"] = { hitRate = 0.045, tankOnly = true, share = 0.056, avgDmg = 7851966, guid = 124255, n = 112 }
-E["General Nazgrim"]["Sundering Blow"] = { hitRate = 0.17, tankOnly = true, share = 0.077, avgDmg = 2822121, guid = 143494, n = 112 }
-E["General Nazgrim"]["War Song"] = { hitRate = 0.982, tankOnly = false, share = 0.217, avgDmg = 1382865, guid = 143503, n = 112 }
+E["General Nazgrim"]["Aftershock"] = { hitRate = 0.054, tankOnly = false, share = 0.004, avgDmg = 451848, guid = 143712, n = 112 }
+E["General Nazgrim"]["Arcane Shock"] = { hitRate = 0.312, tankOnly = false, share = 0.018, avgDmg = 388954, guid = 143432, n = 112 }
+E["General Nazgrim"]["Backstab"] = { hitRate = 0.089, tankOnly = false, share = 0.005, avgDmg = 402539, guid = 143481, n = 112 }
+E["General Nazgrim"]["Bonecracker"] = { hitRate = 0.652, tankOnly = false, share = 0.215, avgDmg = 2218945, guid = 143638, n = 112 }
+E["General Nazgrim"]["Heroic Shockwave"] = { hitRate = 0.429, tankOnly = false, share = 0.022, avgDmg = 338041, guid = 143716, n = 112 }
+E["General Nazgrim"]["Ironstorm"] = { hitRate = 0.473, tankOnly = false, share = 0.042, avgDmg = 595952, guid = 143421, n = 112 }
+E["General Nazgrim"]["Magistrike"] = { hitRate = 0.214, tankOnly = false, share = 0.01, avgDmg = 311683, guid = 143431, n = 112 }
+E["General Nazgrim"]["Melee"] = { hitRate = 0.464, tankOnly = false, share = 0.243, avgDmg = 3519829, guid = 1, n = 112 }
+E["General Nazgrim"]["Ravager"] = { hitRate = 0.429, tankOnly = false, share = 0.078, avgDmg = 1225989, guid = 143873, n = 112 }
+E["General Nazgrim"]["Stagger"] = { hitRate = 0.054, tankOnly = true, share = 0.06, avgDmg = 7499648, guid = 124255, n = 112 }
+E["General Nazgrim"]["Sundering Blow"] = { hitRate = 0.17, tankOnly = true, share = 0.08, avgDmg = 3165248, guid = 143494, n = 112 }
+E["General Nazgrim"]["War Song"] = { hitRate = 0.973, tankOnly = false, share = 0.223, avgDmg = 1537028, guid = 143503, n = 112 }
 E.ids[51603] = "General Nazgrim"
 E["Immerseus"] = E["Immerseus"] or {}
-E["Immerseus"]["Corrosive Blast"] = { hitRate = 0.296, tankOnly = false, share = 0.065, avgDmg = 1245309, guid = 143436, n = 108 }
-E["Immerseus"]["Erupting Sha"] = { hitRate = 0.787, tankOnly = false, share = 0.055, avgDmg = 398551, guid = 143498, n = 108 }
-E["Immerseus"]["Erupting Water"] = { hitRate = 1, tankOnly = false, share = 0.263, avgDmg = 1497360, guid = 145377, n = 108 }
-E["Immerseus"]["Melee"] = { hitRate = 0.25, tankOnly = false, share = 0.113, avgDmg = 2572007, guid = 1, n = 108 }
-E["Immerseus"]["Seeping Sha"] = { hitRate = 0.083, tankOnly = false, share = 0.006, avgDmg = 381128, guid = 143286, n = 108 }
-E["Immerseus"]["Sha Bolt"] = { hitRate = 0.722, tankOnly = false, share = 0.03, avgDmg = 235313, guid = 143295, n = 108 }
-E["Immerseus"]["Sha Splash"] = { hitRate = 1, tankOnly = false, share = 0.392, avgDmg = 2233792, guid = 143297, n = 108 }
-E["Immerseus"]["Swirl"] = { hitRate = 0.667, tankOnly = false, share = 0.065, avgDmg = 555080, guid = 143413, n = 108 }
+E["Immerseus"]["Corrosive Blast"] = { hitRate = 0.284, tankOnly = false, share = 0.069, avgDmg = 1249193, guid = 143436, n = 109 }
+E["Immerseus"]["Erupting Sha"] = { hitRate = 0.706, tankOnly = false, share = 0.046, avgDmg = 339146, guid = 143498, n = 109 }
+E["Immerseus"]["Erupting Water"] = { hitRate = 1, tankOnly = false, share = 0.274, avgDmg = 1418380, guid = 145377, n = 109 }
+E["Immerseus"]["Melee"] = { hitRate = 0.248, tankOnly = false, share = 0.106, avgDmg = 2222853, guid = 1, n = 109 }
+E["Immerseus"]["Seeping Sha"] = { hitRate = 0.183, tankOnly = false, share = 0.01, avgDmg = 285035, guid = 143286, n = 109 }
+E["Immerseus"]["Sha Bolt"] = { hitRate = 0.734, tankOnly = false, share = 0.028, avgDmg = 199338, guid = 143295, n = 109 }
+E["Immerseus"]["Sha Splash"] = { hitRate = 1, tankOnly = false, share = 0.411, avgDmg = 2122983, guid = 143297, n = 109 }
+E["Immerseus"]["Swirl"] = { hitRate = 0.532, tankOnly = false, share = 0.042, avgDmg = 404028, guid = 143412, n = 109 }
 E.ids[51602] = "Immerseus"
 E["Iron Juggernaut"] = E["Iron Juggernaut"] or {}
-E["Iron Juggernaut"]["Borer Drill"] = { hitRate = 0.8, tankOnly = false, share = 0.129, avgDmg = 1352048, guid = 144218, n = 110 }
-E["Iron Juggernaut"]["Cutter Laser"] = { hitRate = 0.091, tankOnly = false, share = 0.004, avgDmg = 391869, guid = 144918, n = 110 }
-E["Iron Juggernaut"]["Demolisher Cannons"] = { hitRate = 0.709, tankOnly = false, share = 0.104, avgDmg = 1236917, guid = 144154, n = 110 }
-E["Iron Juggernaut"]["Engulfed Explosion"] = { hitRate = 0.245, tankOnly = false, share = 0.053, avgDmg = 1812468, guid = 144791, n = 110 }
-E["Iron Juggernaut"]["Flame Vents"] = { hitRate = 0.182, tankOnly = false, share = 0.033, avgDmg = 1513228, guid = 144464, n = 110 }
-E["Iron Juggernaut"]["Ignite Armor"] = { hitRate = 0.227, tankOnly = false, share = 0.168, avgDmg = 6205723, guid = 144467, n = 110 }
-E["Iron Juggernaut"]["Laser Burn"] = { hitRate = 0.509, tankOnly = false, share = 0.065, avgDmg = 1079050, guid = 144459, n = 110 }
-E["Iron Juggernaut"]["Melee"] = { hitRate = 0.2, tankOnly = true, share = 0.103, avgDmg = 4331259, guid = 1, n = 110 }
-E["Iron Juggernaut"]["Mortar Blast"] = { hitRate = 0.7, tankOnly = false, share = 0.092, avgDmg = 1102150, guid = 144316, n = 110 }
-E["Iron Juggernaut"]["Seismic Activity"] = { hitRate = 1, tankOnly = false, share = 0.236, avgDmg = 1988561, guid = 144484, n = 110 }
-E["Iron Juggernaut"]["Shock Pulse"] = { hitRate = 0.2, tankOnly = false, share = 0.004, avgDmg = 187137, guid = 144485, n = 110 }
-E["Iron Juggernaut"]["Tar Explosion"] = { hitRate = 0.064, tankOnly = false, share = 0.001, avgDmg = 197719, guid = 144919, n = 110 }
+E["Iron Juggernaut"]["Borer Drill"] = { hitRate = 0.789, tankOnly = false, share = 0.13, avgDmg = 1496479, guid = 144218, n = 109 }
+E["Iron Juggernaut"]["Crawler Mine Blast"] = { hitRate = 0.128, tankOnly = false, share = 0.006, avgDmg = 418362, guid = 144766, n = 109 }
+E["Iron Juggernaut"]["Demolisher Cannons"] = { hitRate = 0.679, tankOnly = false, share = 0.104, avgDmg = 1400119, guid = 144154, n = 109 }
+E["Iron Juggernaut"]["Engulfed Explosion"] = { hitRate = 0.229, tankOnly = false, share = 0.054, avgDmg = 2142181, guid = 144791, n = 109 }
+E["Iron Juggernaut"]["Falling"] = { hitRate = 0.046, tankOnly = false, share = 0.006, avgDmg = 1219142, guid = 3, n = 109 }
+E["Iron Juggernaut"]["Flame Vents"] = { hitRate = 0.138, tankOnly = false, share = 0.024, avgDmg = 1595134, guid = 144464, n = 109 }
+E["Iron Juggernaut"]["Ignite Armor"] = { hitRate = 0.303, tankOnly = false, share = 0.188, avgDmg = 5671941, guid = 144467, n = 109 }
+E["Iron Juggernaut"]["Laser Burn"] = { hitRate = 0.532, tankOnly = false, share = 0.067, avgDmg = 1153249, guid = 144459, n = 109 }
+E["Iron Juggernaut"]["Melee"] = { hitRate = 0.202, tankOnly = false, share = 0.094, avgDmg = 4230683, guid = 1, n = 109 }
+E["Iron Juggernaut"]["Mortar Blast"] = { hitRate = 0.679, tankOnly = false, share = 0.094, avgDmg = 1262250, guid = 144316, n = 109 }
+E["Iron Juggernaut"]["Seismic Activity"] = { hitRate = 0.982, tankOnly = false, share = 0.215, avgDmg = 1995335, guid = 144484, n = 109 }
+E["Iron Juggernaut"]["Shock Pulse"] = { hitRate = 0.138, tankOnly = false, share = 0.003, avgDmg = 175630, guid = 144485, n = 109 }
+E["Iron Juggernaut"]["Tar Explosion"] = { hitRate = 0.055, tankOnly = false, share = 0.001, avgDmg = 197978, guid = 144919, n = 109 }
 E.ids[51600] = "Iron Juggernaut"
 E["Kor'kron Dark Shaman"] = E["Kor'kron Dark Shaman"] or {}
-E["Kor'kron Dark Shaman"]["Falling Ash"] = { hitRate = 0.782, tankOnly = false, share = 0.092, avgDmg = 613443, guid = 143987, n = 110 }
-E["Kor'kron Dark Shaman"]["Foul Geyser"] = { hitRate = 0.409, tankOnly = false, share = 0.083, avgDmg = 1052528, guid = 143993, n = 110 }
-E["Kor'kron Dark Shaman"]["Foul Stream"] = { hitRate = 0.364, tankOnly = false, share = 0.031, avgDmg = 437941, guid = 144090, n = 110 }
-E["Kor'kron Dark Shaman"]["Foulness"] = { hitRate = 0.1, tankOnly = false, share = 0.007, avgDmg = 356393, guid = 144066, n = 110 }
-E["Kor'kron Dark Shaman"]["Froststorm Bolt"] = { hitRate = 0.218, tankOnly = false, share = 0.065, avgDmg = 1558462, guid = 144214, n = 110 }
-E["Kor'kron Dark Shaman"]["Froststorm Strike"] = { hitRate = 0.218, tankOnly = false, share = 0.108, avgDmg = 2577410, guid = 144215, n = 110 }
-E["Kor'kron Dark Shaman"]["Melee"] = { hitRate = 0.609, tankOnly = false, share = 0.266, avgDmg = 2276565, guid = 1, n = 110 }
-E["Kor'kron Dark Shaman"]["Rend"] = { hitRate = 0.045, tankOnly = true, share = 0.012, avgDmg = 1324477, guid = 144304, n = 110 }
-E["Kor'kron Dark Shaman"]["Stagger"] = { hitRate = 0.055, tankOnly = true, share = 0.033, avgDmg = 3142387, guid = 124255, n = 110 }
-E["Kor'kron Dark Shaman"]["Swipe"] = { hitRate = 0.045, tankOnly = false, share = 0.004, avgDmg = 495313, guid = 144303, n = 110 }
-E["Kor'kron Dark Shaman"]["Toxic Mist"] = { hitRate = 0.555, tankOnly = false, share = 0.171, avgDmg = 1610692, guid = 144089, n = 110 }
-E["Kor'kron Dark Shaman"]["Toxic Storm"] = { hitRate = 0.545, tankOnly = false, share = 0.099, avgDmg = 950138, guid = 144017, n = 110 }
-E["Kor'kron Dark Shaman"]["Toxic Tornado"] = { hitRate = 0.309, tankOnly = false, share = 0.03, avgDmg = 498205, guid = 144030, n = 110 }
+E["Kor'kron Dark Shaman"]["Falling Ash"] = { hitRate = 0.773, tankOnly = false, share = 0.09, avgDmg = 645905, guid = 143987, n = 110 }
+E["Kor'kron Dark Shaman"]["Foul Geyser"] = { hitRate = 0.409, tankOnly = false, share = 0.09, avgDmg = 1227980, guid = 143993, n = 110 }
+E["Kor'kron Dark Shaman"]["Foul Stream"] = { hitRate = 0.482, tankOnly = false, share = 0.042, avgDmg = 488546, guid = 144090, n = 110 }
+E["Kor'kron Dark Shaman"]["Foulness"] = { hitRate = 0.118, tankOnly = false, share = 0.01, avgDmg = 453686, guid = 144066, n = 110 }
+E["Kor'kron Dark Shaman"]["Froststorm Bolt"] = { hitRate = 0.209, tankOnly = false, share = 0.071, avgDmg = 1888546, guid = 144214, n = 110 }
+E["Kor'kron Dark Shaman"]["Froststorm Strike"] = { hitRate = 0.236, tankOnly = false, share = 0.117, avgDmg = 2746569, guid = 144215, n = 110 }
+E["Kor'kron Dark Shaman"]["Melee"] = { hitRate = 0.655, tankOnly = false, share = 0.27, avgDmg = 2295961, guid = 1, n = 110 }
+E["Kor'kron Dark Shaman"]["Toxic Mist"] = { hitRate = 0.609, tankOnly = false, share = 0.17, avgDmg = 1552390, guid = 144089, n = 110 }
+E["Kor'kron Dark Shaman"]["Toxic Storm"] = { hitRate = 0.427, tankOnly = false, share = 0.085, avgDmg = 1105283, guid = 144017, n = 110 }
+E["Kor'kron Dark Shaman"]["Toxic Tornado"] = { hitRate = 0.382, tankOnly = false, share = 0.032, avgDmg = 472686, guid = 144030, n = 110 }
 E.ids[51606] = "Kor'kron Dark Shaman"
 E["Malkorok"] = E["Malkorok"] or {}
-E["Malkorok"]["Ancient Miasma"] = { hitRate = 1, tankOnly = false, share = 0.367, avgDmg = 2256291, guid = 142906, n = 109 }
-E["Malkorok"]["Arcing Smash"] = { hitRate = 0.055, tankOnly = false, share = 0.006, avgDmg = 660000, guid = 142815, n = 109 }
-E["Malkorok"]["Blood Rage"] = { hitRate = 0.339, tankOnly = false, share = 0.112, avgDmg = 2032015, guid = 142890, n = 109 }
-E["Malkorok"]["Breath of Y'Shaarj"] = { hitRate = 0.101, tankOnly = false, share = 0.028, avgDmg = 1678335, guid = 142816, n = 109 }
-E["Malkorok"]["Displaced Energy"] = { hitRate = 0.11, tankOnly = false, share = 0.007, avgDmg = 413958, guid = 142913, n = 109 }
-E["Malkorok"]["Falling"] = { hitRate = 0.312, tankOnly = false, share = 0.017, avgDmg = 330151, guid = 3, n = 109 }
-E["Malkorok"]["Imploding Energy"] = { hitRate = 0.89, tankOnly = false, share = 0.226, avgDmg = 1561766, guid = 142986, n = 109 }
-E["Malkorok"]["Melee"] = { hitRate = 0.202, tankOnly = true, share = 0.171, avgDmg = 5198480, guid = 1, n = 109 }
-E["Malkorok"]["Seismic Slam"] = { hitRate = 0.358, tankOnly = false, share = 0.047, avgDmg = 808185, guid = 142849, n = 109 }
-E["Malkorok"]["Stagger"] = { hitRate = 0.055, tankOnly = true, share = 0.018, avgDmg = 2043636, guid = 124255, n = 109 }
+E["Malkorok"]["Ancient Miasma"] = { hitRate = 1, tankOnly = false, share = 0.367, avgDmg = 2369673, guid = 142906, n = 110 }
+E["Malkorok"]["Arcing Smash"] = { hitRate = 0.082, tankOnly = false, share = 0.009, avgDmg = 736667, guid = 142815, n = 110 }
+E["Malkorok"]["Blood Rage"] = { hitRate = 0.436, tankOnly = false, share = 0.139, avgDmg = 2055655, guid = 142890, n = 110 }
+E["Malkorok"]["Breath of Y'Shaarj"] = { hitRate = 0.082, tankOnly = false, share = 0.02, avgDmg = 1569965, guid = 142816, n = 110 }
+E["Malkorok"]["Displaced Energy"] = { hitRate = 0.109, tankOnly = false, share = 0.008, avgDmg = 468750, guid = 142913, n = 110 }
+E["Malkorok"]["Falling"] = { hitRate = 0.282, tankOnly = false, share = 0.015, avgDmg = 350846, guid = 3, n = 110 }
+E["Malkorok"]["Imploding Energy"] = { hitRate = 0.918, tankOnly = false, share = 0.21, avgDmg = 1479903, guid = 142986, n = 110 }
+E["Malkorok"]["Melee"] = { hitRate = 0.2, tankOnly = true, share = 0.17, avgDmg = 5486354, guid = 1, n = 110 }
+E["Malkorok"]["Seismic Slam"] = { hitRate = 0.345, tankOnly = false, share = 0.048, avgDmg = 893841, guid = 142849, n = 110 }
 E.ids[51595] = "Malkorok"
 E["Norushen"] = E["Norushen"] or {}
-E["Norushen"]["Blind Hatred"] = { hitRate = 0.127, tankOnly = false, share = 0.004, avgDmg = 460653, guid = 145227, n = 110 }
-E["Norushen"]["Burst of Anger"] = { hitRate = 0.891, tankOnly = false, share = 0.029, avgDmg = 430949, guid = 147082, n = 110 }
-E["Norushen"]["Disheartening Laugh"] = { hitRate = 0.073, tankOnly = false, share = 0.002, avgDmg = 311938, guid = 146707, n = 110 }
-E["Norushen"]["Expelled Corruption"] = { hitRate = 0.3, tankOnly = false, share = 0.004, avgDmg = 175547, guid = 145134, n = 110 }
-E["Norushen"]["Icy Fear"] = { hitRate = 1, tankOnly = false, share = 0.729, avgDmg = 9571991, guid = 145735, n = 110 }
-E["Norushen"]["Melee"] = { hitRate = 0.345, tankOnly = false, share = 0.128, avgDmg = 4882161, guid = 1, n = 110 }
-E["Norushen"]["Residual Corruption"] = { hitRate = 0.982, tankOnly = false, share = 0.076, avgDmg = 1020952, guid = 145073, n = 110 }
-E["Norushen"]["Unleashed Anger"] = { hitRate = 0.182, tankOnly = false, share = 0.02, avgDmg = 1461016, guid = 145212, n = 110 }
+E["Norushen"]["Blind Hatred"] = { hitRate = 0.155, tankOnly = false, share = 0.005, avgDmg = 360136, guid = 145227, n = 110 }
+E["Norushen"]["Burst of Anger"] = { hitRate = 0.891, tankOnly = false, share = 0.035, avgDmg = 476103, guid = 147082, n = 110 }
+E["Norushen"]["Disheartening Laugh"] = { hitRate = 0.091, tankOnly = false, share = 0.002, avgDmg = 326550, guid = 146707, n = 110 }
+E["Norushen"]["Expelled Corruption"] = { hitRate = 0.309, tankOnly = false, share = 0.005, avgDmg = 178332, guid = 145134, n = 110 }
+E["Norushen"]["Icy Fear"] = { hitRate = 1, tankOnly = false, share = 0.702, avgDmg = 8540170, guid = 145735, n = 110 }
+E["Norushen"]["Melee"] = { hitRate = 0.391, tankOnly = false, share = 0.134, avgDmg = 4157889, guid = 1, n = 110 }
+E["Norushen"]["Residual Corruption"] = { hitRate = 1, tankOnly = false, share = 0.084, avgDmg = 1017587, guid = 145073, n = 110 }
+E["Norushen"]["Unleashed Anger"] = { hitRate = 0.191, tankOnly = false, share = 0.021, avgDmg = 1365740, guid = 145212, n = 110 }
 E.ids[51624] = "Norushen"
 E["Paragons of the Klaxxi"] = E["Paragons of the Klaxxi"] or {}
-E["Paragons of the Klaxxi"]["Caustic Amber"] = { hitRate = 0.49, tankOnly = false, share = 0.071, avgDmg = 1318443, guid = 143735, n = 100 }
-E["Paragons of the Klaxxi"]["Caustic Blood"] = { hitRate = 0.05, tankOnly = true, share = 0.02, avgDmg = 3701807, guid = 142315, n = 100 }
-E["Paragons of the Klaxxi"]["Death from Above"] = { hitRate = 0.21, tankOnly = false, share = 0.012, avgDmg = 534457, guid = 142232, n = 100 }
-E["Paragons of the Klaxxi"]["Devour"] = { hitRate = 0.14, tankOnly = false, share = 0.013, avgDmg = 876581, guid = 142649, n = 100 }
-E["Paragons of the Klaxxi"]["Diminish"] = { hitRate = 0.64, tankOnly = false, share = 0.06, avgDmg = 862081, guid = 143666, n = 100 }
-E["Paragons of the Klaxxi"]["Feed"] = { hitRate = 0.17, tankOnly = false, share = 0.122, avgDmg = 6595054, guid = 143362, n = 100 }
-E["Paragons of the Klaxxi"]["Fiery Edge"] = { hitRate = 0.68, tankOnly = false, share = 0.09, avgDmg = 1207898, guid = 142809, n = 100 }
-E["Paragons of the Klaxxi"]["Fire"] = { hitRate = 0.32, tankOnly = false, share = 0.019, avgDmg = 540737, guid = 142950, n = 100 }
-E["Paragons of the Klaxxi"]["Hew"] = { hitRate = 0.08, tankOnly = true, share = 0.033, avgDmg = 3824395, guid = 143274, n = 100 }
-E["Paragons of the Klaxxi"]["Melee"] = { hitRate = 0.26, tankOnly = false, share = 0.158, avgDmg = 5560554, guid = 1, n = 100 }
-E["Paragons of the Klaxxi"]["Multi-Shot"] = { hitRate = 0.81, tankOnly = false, share = 0.141, avgDmg = 1599699, guid = 144839, n = 100 }
-E["Paragons of the Klaxxi"]["Razor Sharp Blades"] = { hitRate = 0.13, tankOnly = true, share = 0.108, avgDmg = 7611887, guid = 142930, n = 100 }
-E["Paragons of the Klaxxi"]["Reaction: Red"] = { hitRate = 0.06, tankOnly = false, share = 0.003, avgDmg = 533782, guid = 142736, n = 100 }
-E["Paragons of the Klaxxi"]["Sonic Projection"] = { hitRate = 0.21, tankOnly = false, share = 0.042, avgDmg = 1810291, guid = 143768, n = 100 }
-E["Paragons of the Klaxxi"]["Sonic Resonance"] = { hitRate = 0.06, tankOnly = false, share = 0.002, avgDmg = 232132, guid = 144094, n = 100 }
-E["Paragons of the Klaxxi"]["Tenderizing Strikes"] = { hitRate = 0.06, tankOnly = false, share = 0.014, avgDmg = 2176817, guid = 142929, n = 100 }
-E["Paragons of the Klaxxi"]["Vicious Assault"] = { hitRate = 0.09, tankOnly = true, share = 0.041, avgDmg = 4207528, guid = 143979, n = 100 }
-E["Paragons of the Klaxxi"]["Whirling"] = { hitRate = 0.23, tankOnly = false, share = 0.018, avgDmg = 715962, guid = 143702, n = 100 }
+E["Paragons of the Klaxxi"]["Caustic Amber"] = { hitRate = 0.51, tankOnly = false, share = 0.072, avgDmg = 1346463, guid = 143735, n = 100 }
+E["Paragons of the Klaxxi"]["Death from Above"] = { hitRate = 0.13, tankOnly = false, share = 0.007, avgDmg = 502750, guid = 142232, n = 100 }
+E["Paragons of the Klaxxi"]["Devour"] = { hitRate = 0.1, tankOnly = false, share = 0.01, avgDmg = 954647, guid = 142649, n = 100 }
+E["Paragons of the Klaxxi"]["Diminish"] = { hitRate = 0.55, tankOnly = false, share = 0.047, avgDmg = 822851, guid = 143666, n = 100 }
+E["Paragons of the Klaxxi"]["Feed"] = { hitRate = 0.28, tankOnly = false, share = 0.134, avgDmg = 4589536, guid = 143362, n = 100 }
+E["Paragons of the Klaxxi"]["Fiery Edge"] = { hitRate = 0.6, tankOnly = false, share = 0.074, avgDmg = 1177547, guid = 142809, n = 100 }
+E["Paragons of the Klaxxi"]["Fire"] = { hitRate = 0.34, tankOnly = false, share = 0.03, avgDmg = 838310, guid = 142950, n = 100 }
+E["Paragons of the Klaxxi"]["Melee"] = { hitRate = 0.26, tankOnly = false, share = 0.176, avgDmg = 6503251, guid = 1, n = 100 }
+E["Paragons of the Klaxxi"]["Multi-Shot"] = { hitRate = 0.81, tankOnly = false, share = 0.179, avgDmg = 2123587, guid = 144839, n = 100 }
+E["Paragons of the Klaxxi"]["Razor Sharp Blades"] = { hitRate = 0.13, tankOnly = true, share = 0.077, avgDmg = 5709353, guid = 142930, n = 100 }
+E["Paragons of the Klaxxi"]["Sonic Projection"] = { hitRate = 0.27, tankOnly = false, share = 0.048, avgDmg = 1712128, guid = 143768, n = 100 }
+E["Paragons of the Klaxxi"]["Sonic Resonance"] = { hitRate = 0.11, tankOnly = false, share = 0.005, avgDmg = 467011, guid = 144094, n = 100 }
+E["Paragons of the Klaxxi"]["Tenderizing Strikes"] = { hitRate = 0.06, tankOnly = false, share = 0.01, avgDmg = 1649794, guid = 142929, n = 100 }
+E["Paragons of the Klaxxi"]["Vicious Assault"] = { hitRate = 0.15, tankOnly = false, share = 0.061, avgDmg = 3885309, guid = 143979, n = 100 }
+E["Paragons of the Klaxxi"]["Whirling"] = { hitRate = 0.27, tankOnly = false, share = 0.021, avgDmg = 728850, guid = 143702, n = 100 }
 E.ids[51593] = "Paragons of the Klaxxi"
 E["Sha of Pride"] = E["Sha of Pride"] or {}
-E["Sha of Pride"]["Corrupted Prison"] = { hitRate = 0.273, tankOnly = false, share = 0.017, avgDmg = 418999, guid = 144636, n = 110 }
-E["Sha of Pride"]["Mark of Arrogance"] = { hitRate = 0.745, tankOnly = false, share = 0.535, avgDmg = 4767914, guid = 144351, n = 110 }
-E["Sha of Pride"]["Melee"] = { hitRate = 0.418, tankOnly = false, share = 0.162, avgDmg = 2568147, guid = 1, n = 110 }
-E["Sha of Pride"]["Mocking Blast"] = { hitRate = 0.082, tankOnly = false, share = 0.003, avgDmg = 272975, guid = 144379, n = 110 }
-E["Sha of Pride"]["Projection"] = { hitRate = 0.227, tankOnly = false, share = 0.01, avgDmg = 306532, guid = 145320, n = 110 }
-E["Sha of Pride"]["Self-Reflection"] = { hitRate = 0.2, tankOnly = false, share = 0.014, avgDmg = 454400, guid = 144788, n = 110 }
-E["Sha of Pride"]["Swelling Pride"] = { hitRate = 0.991, tankOnly = false, share = 0.075, avgDmg = 503927, guid = 144400, n = 110 }
-E["Sha of Pride"]["Unleashed"] = { hitRate = 1, tankOnly = false, share = 0.167, avgDmg = 1111072, guid = 144836, n = 110 }
+E["Sha of Pride"]["Bursting Pride"] = { hitRate = 0.045, tankOnly = false, share = 0.002, avgDmg = 262560, guid = 144911, n = 110 }
+E["Sha of Pride"]["Corrupted Prison"] = { hitRate = 0.282, tankOnly = false, share = 0.019, avgDmg = 393972, guid = 144574, n = 110 }
+E["Sha of Pride"]["Mark of Arrogance"] = { hitRate = 0.736, tankOnly = false, share = 0.518, avgDmg = 4140128, guid = 144351, n = 110 }
+E["Sha of Pride"]["Melee"] = { hitRate = 0.391, tankOnly = false, share = 0.178, avgDmg = 2675919, guid = 1, n = 110 }
+E["Sha of Pride"]["Mocking Blast"] = { hitRate = 0.045, tankOnly = false, share = 0.002, avgDmg = 269550, guid = 144379, n = 110 }
+E["Sha of Pride"]["Projection"] = { hitRate = 0.127, tankOnly = false, share = 0.004, avgDmg = 201158, guid = 145320, n = 110 }
+E["Sha of Pride"]["Self-Reflection"] = { hitRate = 0.182, tankOnly = false, share = 0.011, avgDmg = 371536, guid = 144788, n = 110 }
+E["Sha of Pride"]["Swelling Pride"] = { hitRate = 0.991, tankOnly = false, share = 0.077, avgDmg = 458279, guid = 144400, n = 110 }
+E["Sha of Pride"]["Unleashed"] = { hitRate = 0.991, tankOnly = false, share = 0.183, avgDmg = 1086370, guid = 144836, n = 110 }
 E.ids[51604] = "Sha of Pride"
 E["Siegecrafter Blackfuse"] = E["Siegecrafter Blackfuse"] or {}
-E["Siegecrafter Blackfuse"]["Death From Above"] = { hitRate = 0.152, tankOnly = false, share = 0.011, avgDmg = 370895, guid = 144210, n = 99 }
-E["Siegecrafter Blackfuse"]["Detonate!"] = { hitRate = 0.263, tankOnly = false, share = 0.02, avgDmg = 390091, guid = 143002, n = 99 }
-E["Siegecrafter Blackfuse"]["Electrostatic Charge"] = { hitRate = 0.232, tankOnly = false, share = 0.089, avgDmg = 1941372, guid = 143385, n = 99 }
-E["Siegecrafter Blackfuse"]["Magnetic Crush"] = { hitRate = 0.596, tankOnly = false, share = 0.077, avgDmg = 649916, guid = 144466, n = 99 }
-E["Siegecrafter Blackfuse"]["Matter Purification Beam"] = { hitRate = 0.061, tankOnly = false, share = 0.009, avgDmg = 775833, guid = 144335, n = 99 }
-E["Siegecrafter Blackfuse"]["Melee"] = { hitRate = 0.253, tankOnly = false, share = 0.249, avgDmg = 4996881, guid = 1, n = 99 }
-E["Siegecrafter Blackfuse"]["Overload"] = { hitRate = 1, tankOnly = false, share = 0.301, avgDmg = 1523101, guid = 145444, n = 99 }
-E["Siegecrafter Blackfuse"]["Serrated Slash"] = { hitRate = 0.697, tankOnly = false, share = 0.135, avgDmg = 983554, guid = 143327, n = 99 }
-E["Siegecrafter Blackfuse"]["Shockwave Missile"] = { hitRate = 0.343, tankOnly = false, share = 0.025, avgDmg = 369245, guid = 144658, n = 99 }
-E["Siegecrafter Blackfuse"]["Stagger"] = { hitRate = 0.051, tankOnly = true, share = 0.037, avgDmg = 3723759, guid = 124255, n = 99 }
-E["Siegecrafter Blackfuse"]["Superheated"] = { hitRate = 0.313, tankOnly = false, share = 0.043, avgDmg = 694466, guid = 143856, n = 99 }
+E["Siegecrafter Blackfuse"]["Death From Above"] = { hitRate = 0.092, tankOnly = false, share = 0.006, avgDmg = 365213, guid = 144210, n = 98 }
+E["Siegecrafter Blackfuse"]["Detonate!"] = { hitRate = 0.388, tankOnly = false, share = 0.065, avgDmg = 1006927, guid = 143002, n = 98 }
+E["Siegecrafter Blackfuse"]["Electrostatic Charge"] = { hitRate = 0.184, tankOnly = false, share = 0.077, avgDmg = 2525695, guid = 143385, n = 98 }
+E["Siegecrafter Blackfuse"]["Magnetic Crush"] = { hitRate = 0.643, tankOnly = false, share = 0.123, avgDmg = 1151845, guid = 144466, n = 98 }
+E["Siegecrafter Blackfuse"]["Matter Purification Beam"] = { hitRate = 0.061, tankOnly = false, share = 0.005, avgDmg = 514583, guid = 144335, n = 98 }
+E["Siegecrafter Blackfuse"]["Melee"] = { hitRate = 0.204, tankOnly = false, share = 0.248, avgDmg = 7331077, guid = 1, n = 98 }
+E["Siegecrafter Blackfuse"]["Overload"] = { hitRate = 1, tankOnly = false, share = 0.247, avgDmg = 1488037, guid = 145444, n = 98 }
+E["Siegecrafter Blackfuse"]["Serrated Slash"] = { hitRate = 0.714, tankOnly = false, share = 0.133, avgDmg = 1121397, guid = 143327, n = 98 }
+E["Siegecrafter Blackfuse"]["Shockwave Missile"] = { hitRate = 0.337, tankOnly = false, share = 0.028, avgDmg = 495800, guid = 144658, n = 98 }
+E["Siegecrafter Blackfuse"]["Superheated"] = { hitRate = 0.286, tankOnly = false, share = 0.04, avgDmg = 848749, guid = 143856, n = 98 }
 E.ids[51601] = "Siegecrafter Blackfuse"
 E["Spoils of Pandaria"] = E["Spoils of Pandaria"] or {}
-E["Spoils of Pandaria"]["Carnivorous Bite"] = { hitRate = 0.045, tankOnly = false, share = 0.004, avgDmg = 493227, guid = 144853, n = 110 }
-E["Spoils of Pandaria"]["Encapsulated Pheromones"] = { hitRate = 0.364, tankOnly = false, share = 0.052, avgDmg = 883525, guid = 145748, n = 110 }
-E["Spoils of Pandaria"]["Forbidden Magic"] = { hitRate = 0.145, tankOnly = false, share = 0.021, avgDmg = 905505, guid = 145240, n = 110 }
-E["Spoils of Pandaria"]["Fracture"] = { hitRate = 0.245, tankOnly = false, share = 0.028, avgDmg = 691244, guid = 148514, n = 110 }
-E["Spoils of Pandaria"]["Gusting Bomb"] = { hitRate = 0.082, tankOnly = false, share = 0.004, avgDmg = 292101, guid = 145716, n = 110 }
-E["Spoils of Pandaria"]["Gusting Crane Kick"] = { hitRate = 0.091, tankOnly = false, share = 0.006, avgDmg = 437360, guid = 146182, n = 110 }
-E["Spoils of Pandaria"]["Jade Tempest"] = { hitRate = 0.4, tankOnly = false, share = 0.043, avgDmg = 670094, guid = 148583, n = 110 }
-E["Spoils of Pandaria"]["Keg Toss"] = { hitRate = 0.173, tankOnly = false, share = 0.011, avgDmg = 400513, guid = 146217, n = 110 }
-E["Spoils of Pandaria"]["Matter Scramble"] = { hitRate = 0.082, tankOnly = false, share = 0.007, avgDmg = 496859, guid = 145393, n = 110 }
-E["Spoils of Pandaria"]["Melee"] = { hitRate = 0.418, tankOnly = false, share = 0.338, avgDmg = 4990544, guid = 1, n = 110 }
-E["Spoils of Pandaria"]["Molten Fist"] = { hitRate = 0.418, tankOnly = false, share = 0.036, avgDmg = 534136, guid = 148517, n = 110 }
-E["Spoils of Pandaria"]["Nova"] = { hitRate = 0.091, tankOnly = false, share = 0.007, avgDmg = 490719, guid = 142775, n = 110 }
-E["Spoils of Pandaria"]["Path of Blossoms"] = { hitRate = 0.064, tankOnly = false, share = 0.006, avgDmg = 554223, guid = 146257, n = 110 }
-E["Spoils of Pandaria"]["Pheromone Cloud"] = { hitRate = 0.945, tankOnly = false, share = 0.266, avgDmg = 1735885, guid = 148760, n = 110 }
-E["Spoils of Pandaria"]["Pulse"] = { hitRate = 0.282, tankOnly = false, share = 0.032, avgDmg = 711136, guid = 142759, n = 110 }
-E["Spoils of Pandaria"]["Return to Stone"] = { hitRate = 0.218, tankOnly = false, share = 0.013, avgDmg = 365248, guid = 145514, n = 110 }
-E["Spoils of Pandaria"]["Set to Blow"] = { hitRate = 0.136, tankOnly = false, share = 0.016, avgDmg = 735947, guid = 145993, n = 110 }
-E["Spoils of Pandaria"]["Shadow Volley"] = { hitRate = 0.4, tankOnly = false, share = 0.041, avgDmg = 635781, guid = 148516, n = 110 }
-E["Spoils of Pandaria"]["Stagger"] = { hitRate = 0.055, tankOnly = true, share = 0.043, avgDmg = 4842562, guid = 124255, n = 110 }
-E["Spoils of Pandaria"]["Windstorm"] = { hitRate = 0.155, tankOnly = false, share = 0.014, avgDmg = 569776, guid = 145817, n = 110 }
+E["Spoils of Pandaria"]["Encapsulated Pheromones"] = { hitRate = 0.373, tankOnly = false, share = 0.061, avgDmg = 986415, guid = 145748, n = 110 }
+E["Spoils of Pandaria"]["Forbidden Magic"] = { hitRate = 0.145, tankOnly = false, share = 0.019, avgDmg = 774079, guid = 145240, n = 110 }
+E["Spoils of Pandaria"]["Fracture"] = { hitRate = 0.3, tankOnly = false, share = 0.039, avgDmg = 796651, guid = 148514, n = 110 }
+E["Spoils of Pandaria"]["Gusting Bomb"] = { hitRate = 0.1, tankOnly = false, share = 0.005, avgDmg = 290059, guid = 145716, n = 110 }
+E["Spoils of Pandaria"]["Gusting Crane Kick"] = { hitRate = 0.091, tankOnly = false, share = 0.007, avgDmg = 473377, guid = 146182, n = 110 }
+E["Spoils of Pandaria"]["Jade Tempest"] = { hitRate = 0.336, tankOnly = false, share = 0.038, avgDmg = 692784, guid = 148583, n = 110 }
+E["Spoils of Pandaria"]["Keg Toss"] = { hitRate = 0.173, tankOnly = false, share = 0.011, avgDmg = 394820, guid = 146217, n = 110 }
+E["Spoils of Pandaria"]["Matter Scramble"] = { hitRate = 0.082, tankOnly = false, share = 0.007, avgDmg = 496815, guid = 145393, n = 110 }
+E["Spoils of Pandaria"]["Melee"] = { hitRate = 0.445, tankOnly = false, share = 0.344, avgDmg = 4687931, guid = 1, n = 110 }
+E["Spoils of Pandaria"]["Molten Fist"] = { hitRate = 0.391, tankOnly = false, share = 0.035, avgDmg = 546651, guid = 148517, n = 110 }
+E["Spoils of Pandaria"]["Nova"] = { hitRate = 0.082, tankOnly = false, share = 0.005, avgDmg = 361649, guid = 142775, n = 110 }
+E["Spoils of Pandaria"]["Path of Blossoms"] = { hitRate = 0.109, tankOnly = false, share = 0.01, avgDmg = 570383, guid = 146257, n = 110 }
+E["Spoils of Pandaria"]["Pheromone Cloud"] = { hitRate = 0.936, tankOnly = false, share = 0.248, avgDmg = 1607196, guid = 148760, n = 110 }
+E["Spoils of Pandaria"]["Pulse"] = { hitRate = 0.255, tankOnly = false, share = 0.028, avgDmg = 659810, guid = 142759, n = 110 }
+E["Spoils of Pandaria"]["Return to Stone"] = { hitRate = 0.2, tankOnly = false, share = 0.013, avgDmg = 394556, guid = 145514, n = 110 }
+E["Spoils of Pandaria"]["Set to Blow"] = { hitRate = 0.127, tankOnly = false, share = 0.015, avgDmg = 706086, guid = 145993, n = 110 }
+E["Spoils of Pandaria"]["Shadow Volley"] = { hitRate = 0.364, tankOnly = false, share = 0.039, avgDmg = 648550, guid = 148516, n = 110 }
+E["Spoils of Pandaria"]["Stagger"] = { hitRate = 0.055, tankOnly = true, share = 0.043, avgDmg = 4783311, guid = 124255, n = 110 }
+E["Spoils of Pandaria"]["Windstorm"] = { hitRate = 0.2, tankOnly = false, share = 0.019, avgDmg = 578847, guid = 145817, n = 110 }
 E.ids[51594] = "Spoils of Pandaria"
 E["Thok the Bloodthirsty"] = E["Thok the Bloodthirsty"] or {}
-E["Thok the Bloodthirsty"]["Deafening Screech"] = { hitRate = 1, tankOnly = false, share = 0.823, avgDmg = 12067811, guid = 143343, n = 99 }
-E["Thok the Bloodthirsty"]["Fearsome Roar"] = { hitRate = 0.192, tankOnly = true, share = 0.015, avgDmg = 1121700, guid = 143426, n = 99 }
-E["Thok the Bloodthirsty"]["Melee"] = { hitRate = 0.212, tankOnly = false, share = 0.123, avgDmg = 8514455, guid = 1, n = 99 }
-E["Thok the Bloodthirsty"]["Shock Blast"] = { hitRate = 0.808, tankOnly = false, share = 0.025, avgDmg = 461969, guid = 143707, n = 99 }
+E["Thok the Bloodthirsty"]["Deafening Screech"] = { hitRate = 1, tankOnly = false, share = 0.832, avgDmg = 12856834, guid = 143343, n = 99 }
+E["Thok the Bloodthirsty"]["Fearsome Roar"] = { hitRate = 0.192, tankOnly = true, share = 0.013, avgDmg = 1070091, guid = 143426, n = 99 }
+E["Thok the Bloodthirsty"]["Icy Blood"] = { hitRate = 0.051, tankOnly = false, share = 0, avgDmg = 140300, guid = 143800, n = 99 }
+E["Thok the Bloodthirsty"]["Melee"] = { hitRate = 0.202, tankOnly = false, share = 0.112, avgDmg = 8581974, guid = 1, n = 99 }
+E["Thok the Bloodthirsty"]["Shock Blast"] = { hitRate = 0.808, tankOnly = false, share = 0.021, avgDmg = 395954, guid = 143707, n = 99 }
 E.ids[51599] = "Thok the Bloodthirsty"
