@@ -1,6 +1,6 @@
 # TrueParse Changelog
 
-## Unreleased
+## 2.16.12
 
 The retail interface number is now 120107, so the AddOns list no longer
 marks TrueParse out of date on patch 12.1.7.
