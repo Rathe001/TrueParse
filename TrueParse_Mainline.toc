@@ -1,4 +1,4 @@
-﻿## Interface: 120100
+## Interface: 120107
 ## Title: TrueParse
 ## Notes: A parse that shows you actually did your job. Group contribution meter.
 ## Author: Josh

@@ -65,6 +65,24 @@ do
 	end
 end
 
+-- A UTF-8 byte-order mark at the top of a TOC. The client reads past it, but
+-- the daily interface bump (toc-interface.yml) matches "^## Interface" and
+-- does not: from 2026-07-20 to 2026-12-11 it skipped all three TOCs and
+-- reported success, so retail shipped Interface 120100 through patches 12.1.5
+-- and 12.1.7. Windows PowerShell's Set-Content -Encoding UTF8 adds one.
+local MARK = "\239\187\191"
+local marked = {}
+local function stripMark(toc, line)
+	if line:sub(1, 3) ~= MARK then
+		return line
+	end
+	if not marked[toc] then
+		marked[toc] = true
+		print(("TOC-FAIL  %s starts with a byte-order mark; save it as UTF-8 without one"):format(toc))
+	end
+	return line:sub(4)
+end
+
 local function checkToc(toc)
 	-- a FRESH namespace per client: the two TOCs load different files and
 	-- must not inherit each other's tables
@@ -75,7 +93,7 @@ local function checkToc(toc)
 	-- line survives into the shipped TOC and must therefore be shippable.
 	local packaged = true
 	for line in io.lines(toc) do
-		line = line:gsub("^98791", ""):gsub("%s+$", "")
+		line = stripMark(toc, line):gsub("%s+$", "")
 		if line:match("^#@do%-not%-package@") then
 			packaged = false
 		elseif line:match("^#@end%-do%-not%-package@") then
@@ -83,6 +101,9 @@ local function checkToc(toc)
 		elseif line:match("%.lua$") and not line:match("^#") then
 			files[#files + 1] = { path = (line:gsub("\\", "/")), packaged = packaged }
 		end
+	end
+	if marked[toc] then
+		bad = bad + 1
 	end
 	if not packaged then
 		print(("TOC-FAIL  %s unterminated #@do-not-package@ block"):format(toc))
@@ -132,6 +153,27 @@ local tocs = only and { only } or { "TrueParse_Mists.toc", "TrueParse_Mainline.t
 local failed = 0
 for _, t in ipairs(tocs) do
 	failed = failed + checkToc(t)
+end
+-- TrueParse.toc is the retail fallback for a client that does not read the
+-- suffixed name. Nothing above loads it, so hold it to its twin byte for byte:
+-- a file added to one retail TOC and not the other, or an interface bump that
+-- reached only one, shows here.
+if not only then
+	local function slurp(path)
+		local fh = assert(io.open(path, "rb"))
+		local body = fh:read("a")
+		fh:close()
+		return body
+	end
+	local fallback = slurp("TrueParse.toc")
+	stripMark("TrueParse.toc", fallback)
+	if marked["TrueParse.toc"] then
+		failed = failed + 1
+	end
+	if fallback ~= slurp("TrueParse_Mainline.toc") then
+		print("TOC-FAIL  TrueParse.toc differs from TrueParse_Mainline.toc")
+		failed = failed + 1
+	end
 end
 print("")
 if failed > 0 then
